@@ -176,12 +176,36 @@ Cropped (mailbox and clutter removed), EXIF stripped, Jason confirmed he did thi
   Caption: Finished: security door hung over the new entry door, latching clean.
 
 ----------------------------------------
-DRYWALL TEXTURES (section #drywall-textures)
+WALL TEXTURES WE OFFER (section #drywall-textures)
 ----------------------------------------
-Distinct gallery section for texture examples applied by DEP. Video-first; more named samples can be added in lib/textures.ts.
+Gallery samples of the wall textures DEP offers. Heading is "Wall textures we offer."
+Copy lives in lib/textures.ts. Photos and the looping clip live in public/gallery/textures/.
+Santa Barbara and popcorn are not included. Orange peel and smooth walls are mentioned in the intro until photos arrive.
 
-1. Santa Fe
-- /gallery/textures/santa-fe-texture.mp4 (web encode, 1280x576, muted, ~814KB)
-- /gallery/textures/santa-fe-poster.jpg (poster from 12s still)
-Caption: Santa Fe texture with roughly 70% flattened surface and 30% skipped pockets. Applied by DEP Home Repair.
-Note: Reviewed as Santa Fe (not Santa Barbara). Jason described it as 70/30 Santa Fe.
+Santa Fe (featured)
+- /gallery/textures/santa-fe-80-20.mp4 (E01, title band filled from neighboring rows, H.264, muted, 960x720, ~11s, ~1.1MB)
+- /gallery/textures/santa-fe-80-20-poster.jpg (frame at ~4s after title removal)
+- /gallery/textures/santa-fe-80-20.jpg (medium)
+- /gallery/textures/santa-fe-80-20-detail.jpg (D02 close-up from the Santa fe 80/20 album, caption cropped)
+- /gallery/textures/santa-fe-70-30.jpg (medium)
+- /gallery/textures/santa-fe-60-40.jpg (medium, cropped to remove the coin)
+Line: A mostly flattened finish with skipped pockets. In Arizona this is often asked for as 80/20, 70/30, or 60/40.
+Variant lines: 80/20 the lightest look; 70/30 a balanced Santa Fe; 60/40 the most textured of the three.
+Note: The earlier santa-fe-texture.mp4 / santa-fe-poster.jpg (70/30 close-up pan) remain in the folder but are not shown in this draft.
+
+Skip trowel (Southwest)
+- /gallery/textures/skip-trowel.jpg (medium)
+- /gallery/textures/skip-trowel-detail.jpg (raking light)
+Line: Flat circles of mud scattered over a smooth wall, from a lighter low plateau to a heavier look.
+
+Knockdown (Light)
+- /gallery/textures/knockdown.jpg (medium, switch plate; spray-on sample from Jason's home until a hand-applied board is ready)
+Line: A sprayed texture flattened into small, even pads.
+
+Hawk and trowel
+- /gallery/textures/hawk-trowel.jpg (raking, board edge cropped)
+- /gallery/textures/hawk-trowel-detail.jpg (close)
+Line: Short trowel strokes in mixed directions, applied from a hawk.
+Unused: hawk-trowel medium from the coach library looks like traditional skip, so it was left out.
+
+Left out: E02 portrait video (unclear ratio, 24MB, awkward in a landscape gallery).

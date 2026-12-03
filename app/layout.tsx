@@ -47,7 +47,7 @@ const jsonLd = {
   address: { '@type': 'PostalAddress', addressLocality: 'Chandler', addressRegion: 'AZ', addressCountry: 'US' },
   areaServed: [city('Chandler'), city('Gilbert'), city('Mesa'), city('Scottsdale')],
   description:
-    'Drywall, door, and home repairs for Chandler, Gilbert, southwest Mesa, south Scottsdale and nearby East Valley. One person on the job, flat prices posted up front, jobs under $1,000 total. Not a licensed contractor.',
+    'Drywall, door, and home repairs for Chandler, Gilbert, southwest Mesa, south Scottsdale and nearby East Valley. One person on the job, flat prices posted up front. Small repairs and upgrades that make a big difference. Not a licensed contractor.',
   // Add the Google Business Profile URL here once it is verified and live.
   sameAs: ['https://www.taskrabbit.com/profile/jason-p--132'],
   // TODO(Jason): business hours not set yet. Add openingHoursSpecification once hours are confirmed. Do not guess.

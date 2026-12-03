@@ -42,7 +42,8 @@ export function LandingPageView({ page, areaNote, moreLinks }: Props) {
         <div className="max-w-4xl mx-auto px-4 sm:px-6 text-center">
           <p className="text-sm uppercase tracking-wide opacity-80 mb-3">{page.eyebrow}</p>
           <h1 className="text-3xl sm:text-5xl font-bold mb-5 leading-tight">{page.h1}</h1>
-          <p className="text-lg opacity-95 max-w-2xl mx-auto mb-8">{page.intro}</p>
+          <p className={`text-lg opacity-95 max-w-2xl mx-auto ${page.tagline ? 'mb-4' : 'mb-8'}`}>{page.intro}</p>
+          {page.tagline && <p className="text-base opacity-90 max-w-2xl mx-auto mb-8">{page.tagline}</p>}
           <Ctas />
         </div>
       </section>

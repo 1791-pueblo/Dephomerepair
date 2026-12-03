@@ -23,6 +23,8 @@ export type LandingPage = {
   eyebrow: string;
   h1: string;
   intro: string;
+  /** Short positioning line shown under the intro. */
+  tagline?: string;
   priceBox?: { label: string; price: string; note: string };
   sections: LandingSection[];
   photosHeading?: string;
@@ -36,7 +38,7 @@ const premonsoon = SEASONAL_PACKAGES.find((p) => p.name === 'Pre-Monsoon Prep');
 if (!premonsoon?.price) throw new Error('Pre-Monsoon Prep package price missing in lib/moreHomeFixes.ts');
 export const PRE_MONSOON = premonsoon as { name: string; items: string[]; price: string; priceNote?: string };
 
-const UNDER_1000 = 'Every job stays under $1,000 total, labor and materials together, with no permits. Not a licensed contractor.';
+const POSITIONING_LINE = 'Small repairs and upgrades that make a big difference.';
 
 export const SERVICE_LANDING_PAGES: Record<'security' | 'doors' | 'monsoon' | 'stucco', LandingPage> = {
   security: {
@@ -51,6 +53,7 @@ export const SERVICE_LANDING_PAGES: Record<'security' | 'doors' | 'monsoon' | 's
     h1: 'Security Door Repair & Replacement in Chandler and the East Valley',
     intro:
       "A security door that slams, drags, or won't latch is easy to live with until the lock stops catching. I adjust it, repair it, or swap it for a new one in one visit, at a flat price with the trip included.",
+    tagline: POSITIONING_LINE,
     priceBox: { label: 'Security door repair', price: DOOR_PRICES.securityRepair, note: DOOR_FLAT_PRICE_NOTE },
     sections: [
       {
@@ -92,7 +95,6 @@ export const SERVICE_LANDING_PAGES: Record<'security' | 'doors' | 'monsoon' | 's
       {
         heading: 'Not included',
         bullets: ['Sliding patio screens and screen doors', 'Welding or custom fabrication', 'Custom-size doors (quoted separately)'],
-        body: [UNDER_1000],
       },
     ],
     photosHeading: 'A recent entry, start to finish',
@@ -136,6 +138,7 @@ export const SERVICE_LANDING_PAGES: Record<'security' | 'doors' | 'monsoon' | 's
     h1: 'Door Adjustment & Repair in Chandler and the East Valley',
     intro:
       "Doors that stick, sag, swing open on their own, or won't latch are usually a hinge, a strike plate, or a track, not a new door. Each fix has a flat price per door with the visit included, so you know the number before I arrive.",
+    tagline: POSITIONING_LINE,
     priceBox: { label: 'Hinge adjustments & sag fixes', price: DOOR_PRICES.hingeSag, note: DOOR_FLAT_PRICE_NOTE },
     sections: [
       {
@@ -176,7 +179,6 @@ export const SERVICE_LANDING_PAGES: Record<'security' | 'doors' | 'monsoon' | 's
       {
         heading: 'Not included',
         bullets: ['Sliding patio door rollers', 'Screen doors', 'Exterior frame or jamb rebuilds (quoted separately after a look)', 'Painting'],
-        body: [UNDER_1000],
       },
     ],
     photosHeading: 'Sliding doors, rolling right',
@@ -212,6 +214,7 @@ export const SERVICE_LANDING_PAGES: Record<'security' | 'doors' | 'monsoon' | 's
     h1: 'Pre-Monsoon Home Prep in Chandler and the East Valley',
     intro:
       'Monsoon storms bring wind-driven dust and short, heavy rain. The small gaps around doors, windows, and stucco are where it gets in. This package closes them up in one visit, before the season starts.',
+    tagline: POSITIONING_LINE,
     priceBox: { label: 'Pre-Monsoon Prep package', price: PRE_MONSOON.price, note: PRE_MONSOON.priceNote ?? '' },
     sections: [
       {
@@ -237,7 +240,7 @@ export const SERVICE_LANDING_PAGES: Record<'security' | 'doors' | 'monsoon' | 's
       {
         heading: 'Not included',
         bullets: ['Roofing or roof repair', 'Two-story gutters', 'Painting', 'Irrigation', 'Larger stucco cracks or re-stuccoing'],
-        body: ['Anything extra found on the visit is quoted as its own job. ' + UNDER_1000],
+        body: ['Anything extra found on the visit is quoted as its own job.'],
       },
     ],
     faqs: [
@@ -269,6 +272,7 @@ export const SERVICE_LANDING_PAGES: Record<'security' | 'doors' | 'monsoon' | 's
     h1: 'Stucco Hairline Crack Sealing in Chandler and the East Valley',
     intro:
       'Fine cracks in stucco are common here. The finish expands and shrinks with big swings in temperature, and thin cracks follow. Most are cosmetic, but sealing them keeps dust and storm water from working in.',
+    tagline: POSITIONING_LINE,
     priceBox: {
       label: 'Included in Pre-Monsoon Prep',
       price: PRE_MONSOON.price,
@@ -306,7 +310,6 @@ export const SERVICE_LANDING_PAGES: Record<'security' | 'doors' | 'monsoon' | 's
       {
         heading: 'Not included',
         bullets: ['Re-stuccoing or color coats', 'Painting', 'Structural or foundation repair', 'Roof parapet repairs'],
-        body: [UNDER_1000],
       },
     ],
     faqs: [
