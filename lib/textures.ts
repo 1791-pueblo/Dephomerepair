@@ -4,11 +4,20 @@ export type TexturePhoto = {
   caption: string;
 };
 
+export type TextureVideo = {
+  src: string;
+  posterSrc: string;
+  label: string;
+  /** Tailwind aspect class; defaults to 16/9 in the component */
+  aspectClass?: string;
+};
+
 export type TextureVariantSample = {
   id: string;
   name: string;
   description: string;
   photos: TexturePhoto[];
+  video?: TextureVideo;
 };
 
 export type TextureSample = {
@@ -18,11 +27,7 @@ export type TextureSample = {
   style?: string;
   description: string;
   photos: TexturePhoto[];
-  video?: {
-    src: string;
-    posterSrc: string;
-    label: string;
-  };
+  video?: TextureVideo;
   variants?: TextureVariantSample[];
 };
 
@@ -41,6 +46,7 @@ export const drywallTextures: TextureSample[] = [
       src: '/gallery/textures/santa-fe-80-20.mp4',
       posterSrc: '/gallery/textures/santa-fe-80-20-poster.jpg',
       label: 'Santa Fe 80/20 texture, slow pan of the wall',
+      aspectClass: 'aspect-[960/326]',
     },
     variants: [
       {
@@ -76,6 +82,12 @@ export const drywallTextures: TextureSample[] = [
         id: 'santa-fe-60-40',
         name: '60/40',
         description: 'The most textured of the three, with wider skipped pockets.',
+        video: {
+          src: '/gallery/textures/santa-fe-60-40.mp4',
+          posterSrc: '/gallery/textures/santa-fe-60-40-poster.jpg',
+          label: 'Santa Fe 60/40 texture, close-up pan of the wall',
+          aspectClass: 'aspect-[9/20]',
+        },
         photos: [
           {
             src: '/gallery/textures/santa-fe-60-40.jpg',

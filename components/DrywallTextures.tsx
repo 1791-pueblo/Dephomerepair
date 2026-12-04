@@ -53,14 +53,16 @@ function TextureVideo({
   posterSrc,
   label,
   autoplay,
+  aspectClass = 'aspect-[16/9]',
 }: {
   src: string;
   posterSrc: string;
   label: string;
   autoplay: boolean;
+  aspectClass?: string;
 }) {
   return (
-    <div className="relative aspect-[16/9] bg-slate-100">
+    <div className={`relative bg-slate-100 ${aspectClass}`}>
       <video
         className="absolute inset-0 h-full w-full object-cover"
         autoPlay={autoplay}
@@ -97,6 +99,7 @@ function TextureCard({
           posterSrc={texture.video.posterSrc}
           label={texture.video.label}
           autoplay={autoplayVideo}
+          aspectClass={texture.video.aspectClass}
         />
       )}
       {!texture.video && texture.photos.length > 0 && (
@@ -130,8 +133,19 @@ function TextureCard({
           <div className={`mt-6 grid grid-cols-1 gap-4 ${featured ? 'sm:grid-cols-3' : 'sm:grid-cols-2'}`}>
             {texture.variants.map((variant) => (
               <div key={variant.id}>
+                {variant.video && (
+                  <div className="overflow-hidden rounded-xl border border-slate-100">
+                    <TextureVideo
+                      src={variant.video.src}
+                      posterSrc={variant.video.posterSrc}
+                      label={variant.video.label}
+                      autoplay={autoplayVideo}
+                      aspectClass={variant.video.aspectClass}
+                    />
+                  </div>
+                )}
                 {variant.photos.length > 0 && (
-                  <div className={variant.photos.length > 1 ? 'grid grid-cols-2 gap-px overflow-hidden rounded-xl border border-slate-100' : ''}>
+                  <div className={`${variant.video ? 'mt-3 ' : ''}${variant.photos.length > 1 ? 'grid grid-cols-2 gap-px overflow-hidden rounded-xl border border-slate-100' : ''}`}>
                     {variant.photos.map((photo) => (
                       <TextureImage
                         key={photo.src}
