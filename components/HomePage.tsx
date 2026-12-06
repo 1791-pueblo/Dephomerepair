@@ -1,6 +1,7 @@
 'use client';
 
 import { useEffect, useMemo, useState } from 'react';
+import { useRouter } from 'next/navigation';
 import { HomeView } from './HomeView';
 import {
   allServices,
@@ -67,10 +68,10 @@ export default function Home() {
   const [quickIntake, setQuickIntake] = useState<QuickIntake>({ service: '', city: '', urgency: '' });
   const [activeCategory, setActiveCategory] = useState<'drywall' | 'electrical' | 'plumbing'>('electrical');
   const [showQuote, setShowQuote] = useState(false);
-  const [bookingModalOpen, setBookingModalOpen] = useState(false);
-  const [bookingEmbedUrl, setBookingEmbedUrl] = useState('');
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const [lightbox, setLightbox] = useState<{ src: string; caption: string } | null>(null);
+
+  const router = useRouter();
 
   const cartMap = useMemo(() => {
     const m = new Map<string, CartItem>();
@@ -176,25 +177,19 @@ export default function Home() {
   };
 
   const handleOpenBooking = () => {
-    const tallyUrl = new URL('https://tally.so/r/QKYRWA');
-    tallyUrl.searchParams.append('services', servicesSummary);
-    tallyUrl.searchParams.append('description', description);
-    tallyUrl.searchParams.append('estimatedPrice', String(liveQuote.total));
-    tallyUrl.searchParams.append('quickService', quickIntake.service);
-    tallyUrl.searchParams.append('quickCity', quickIntake.city);
-    tallyUrl.searchParams.append('quickUrgency', quickIntake.urgency);
-    setBookingEmbedUrl(tallyUrl.toString());
-    setBookingModalOpen(true);
+    if (!liveQuote.hasWork) return;
+    const params = new URLSearchParams();
+    if (quickIntake.service) params.set('service', quickIntake.service);
+    const city = quickIntake.city.trim();
+    if (city) params.set('location', city);
+    if (quickIntake.urgency) params.set('urgency', quickIntake.urgency);
+    const notes = description.trim();
+    let prefill = `Instant quote picks: ${servicesSummary}. Estimated total: $${liveQuote.total}.`;
+    if (notes) prefill = `${prefill}\n\n${notes}`;
+    if (prefill.length > 1500) prefill = prefill.slice(0, 1500);
+    params.set('description', prefill);
+    router.push(`/quote?${params.toString()}`);
   };
-
-  useEffect(() => {
-    if (!bookingModalOpen) return;
-    const onEscape = (event: KeyboardEvent) => {
-      if (event.key === 'Escape') setBookingModalOpen(false);
-    };
-    window.addEventListener('keydown', onEscape);
-    return () => window.removeEventListener('keydown', onEscape);
-  }, [bookingModalOpen]);
 
   useEffect(() => {
     const params = new URLSearchParams(window.location.search);
@@ -223,9 +218,6 @@ export default function Home() {
       setActiveCategory={setActiveCategory}
       showQuote={showQuote}
       setShowQuote={setShowQuote}
-      bookingModalOpen={bookingModalOpen}
-      setBookingModalOpen={setBookingModalOpen}
-      bookingEmbedUrl={bookingEmbedUrl}
       mobileMenuOpen={mobileMenuOpen}
       setMobileMenuOpen={setMobileMenuOpen}
       lightbox={lightbox}

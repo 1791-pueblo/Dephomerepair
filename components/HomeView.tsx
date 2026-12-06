@@ -33,9 +33,6 @@ export type HomeViewProps = {
   setActiveCategory: Dispatch<SetStateAction<TradeKey>>;
   showQuote: boolean;
   setShowQuote: Dispatch<SetStateAction<boolean>>;
-  bookingModalOpen: boolean;
-  setBookingModalOpen: Dispatch<SetStateAction<boolean>>;
-  bookingEmbedUrl: string;
   mobileMenuOpen: boolean;
   setMobileMenuOpen: Dispatch<SetStateAction<boolean>>;
   lightbox: { src: string; caption: string } | null;
@@ -59,8 +56,8 @@ export type HomeViewProps = {
 export function HomeView(p: HomeViewProps) {
   const {
     description, setDescription, quoteStarted, setQuoteStarted, quickIntake, setQuickIntake,
-    activeCategory, setActiveCategory, showQuote, setShowQuote, bookingModalOpen, setBookingModalOpen,
-    bookingEmbedUrl, mobileMenuOpen, setMobileMenuOpen, lightbox, setLightbox, cartMap, liveQuote,
+    activeCategory, setActiveCategory, showQuote, setShowQuote,
+    mobileMenuOpen, setMobileMenuOpen, lightbox, setLightbox, cartMap, liveQuote,
     countsByCategory, toggleService, setQty, setSupply, handleQuoteStart, handleOpenBooking,
     CATEGORY_META, QUICK_SERVICE_OPTIONS, QUICK_URGENCY_OPTIONS, activeGroups, itemLabor, itemDevice,
   } = p;
@@ -270,17 +267,6 @@ export function HomeView(p: HomeViewProps) {
         </div>
       </section>
 
-      {bookingModalOpen && (
-        <div className="fixed inset-0 z-50 bg-black/70 p-3 flex items-center justify-center" onClick={() => setBookingModalOpen(false)}>
-          <div className="w-full max-w-4xl bg-white rounded-3xl p-5 sm:p-8 max-h-[92vh] overflow-y-auto" onClick={(e) => e.stopPropagation()}>
-            <div className="flex items-center justify-between mb-4">
-              <h3 className="text-xl font-bold">Complete Your Booking</h3>
-              <button type="button" onClick={() => setBookingModalOpen(false)} className="text-2xl">x</button>
-            </div>
-            {bookingEmbedUrl && <iframe title="DEP Booking Form" src={bookingEmbedUrl} sandbox="allow-scripts allow-forms allow-same-origin allow-popups" className="w-full h-[72vh] rounded-2xl border" />}
-          </div>
-        </div>
-      )}
 
       <PortfolioAbout lightbox={lightbox} setLightbox={setLightbox} />
 

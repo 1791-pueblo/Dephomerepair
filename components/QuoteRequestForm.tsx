@@ -16,8 +16,39 @@ const SERVICE_PREFILL: Record<string, string> = {
   electrical: 'Electrical & Smart Home',
   plumbing: 'Plumbing & Fixtures',
   multiple: 'Multiple Services',
+  'multiple services': 'Multiple Services',
   other: 'Other Small Job',
 };
+
+const URGENCY_PREFILL: Record<string, string> = {
+  emergency: 'emergency',
+  urgent: 'urgent',
+  normal: 'normal',
+  flexible: 'flexible',
+  today: 'emergency',
+  'this week': 'urgent',
+  '1-2 weeks': 'normal',
+  '1–2 weeks': 'normal',
+};
+
+function mapServiceParam(raw: string | null): string {
+  const value = (raw || '').trim();
+  if (!value) return '';
+  if ((QUOTE_SERVICE_OPTIONS as readonly string[]).includes(value)) return value;
+  const lower = value.toLowerCase();
+  const exact = QUOTE_SERVICE_OPTIONS.find((option) => option.toLowerCase() === lower);
+  if (exact) return exact;
+  return SERVICE_PREFILL[lower] || '';
+}
+
+function mapUrgencyParam(raw: string | null): string {
+  const value = (raw || '').trim();
+  if (!value) return '';
+  if (URGENCY.some((option) => option.value === value)) return value;
+  const lower = value.toLowerCase();
+  return URGENCY_PREFILL[lower] || URGENCY_PREFILL[lower.replace(/–/g, '-')] || '';
+}
+
 const MAX_PHOTOS = 3;
 const MAX_EDGE = 1280;
 const BOOKING_URL = process.env.NEXT_PUBLIC_BOOKING_URL || '';
@@ -79,10 +110,23 @@ export function QuoteRequestForm() {
   const startedAt = useRef(0);
   const topRef = useRef<HTMLDivElement>(null);
 
+  const prefilled = useRef(false);
   useEffect(() => {
     startedAt.current = Date.now();
-    const pre = SERVICE_PREFILL[params.get('service') || ''];
-    if (pre) setF((prev) => ({ ...prev, service: pre }));
+    if (prefilled.current) return;
+    const service = mapServiceParam(params.get('service'));
+    const urgency = mapUrgencyParam(params.get('urgency'));
+    const location = (params.get('location') || params.get('city') || '').trim();
+    const description = (params.get('description') || '').trim();
+    if (!service && !urgency && !location && !description) return;
+    prefilled.current = true;
+    setF((prev) => ({
+      ...prev,
+      ...(service ? { service } : {}),
+      ...(urgency ? { urgency } : {}),
+      ...(location ? { location } : {}),
+      ...(description ? { description: description.slice(0, 1500) } : {}),
+    }));
   }, [params]);
 
   const set = (k: keyof Fields) => (e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement | HTMLSelectElement>) => {
