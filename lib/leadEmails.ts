@@ -106,6 +106,7 @@ export function customerAutoReply(lead: QuoteRequest, result: LeadResult, bookin
     'If it is urgent, call or text us at 602-598-1988.',
     '',
     'DEP Home Repair',
+    'Small repairs and upgrades that make a big difference.',
     'Chandler, Gilbert, southwest Mesa & south Scottsdale',
     "Not a licensed contractor. We handle repairs and upgrades that don't require a permit.",
   ].join('\n');
