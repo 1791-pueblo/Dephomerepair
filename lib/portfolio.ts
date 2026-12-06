@@ -116,6 +116,10 @@ export const portfolioProjects: PortfolioProject[] = [
       'The corner at the tub fixture line had opened up and needed a real drywall close-in, not a smear of caulk. The joint was rebuilt, taped, and textured so the repair disappears into the rest of the bath. Texture is included on drywall repairs.',
     photos: [
       {
+        src: '/gallery/tub-wall-01-before.jpg',
+        caption: 'Before: the wall next to the tub had failed, with peeling texture and an open hole at the corner.',
+      },
+      {
         src: 'https://lh3.googleusercontent.com/pw/AP1GczOgMo6G8i-JAmd5ws-aGvSQtf8EJtEKT5C4hhueuSfXMgIqElPP-YC4uAs1EjYLh4hPWx9cpPPIP5CwyZC475LgXC1flY-z9rMkvDZ-XOqkDBv1qQI=w1600',
         caption: 'Before: the corner had opened up at the fixture line and needed a proper drywall close-in, not a smear of caulk.',
       },
