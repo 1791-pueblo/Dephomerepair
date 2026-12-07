@@ -116,6 +116,10 @@ export const portfolioProjects: PortfolioProject[] = [
       'The corner at the tub fixture line had opened up and needed a real drywall close-in, not a smear of caulk. The joint was rebuilt, taped, and textured so the repair disappears into the rest of the bath. Texture is included on drywall repairs.',
     photos: [
       {
+        src: '/gallery/tub-wall-01-before.jpg',
+        caption: 'Before: the wall next to the tub had failed, with peeling texture and an open hole at the corner.',
+      },
+      {
         src: 'https://lh3.googleusercontent.com/pw/AP1GczOgMo6G8i-JAmd5ws-aGvSQtf8EJtEKT5C4hhueuSfXMgIqElPP-YC4uAs1EjYLh4hPWx9cpPPIP5CwyZC475LgXC1flY-z9rMkvDZ-XOqkDBv1qQI=w1600',
         caption: 'Before: the corner had opened up at the fixture line and needed a proper drywall close-in, not a smear of caulk.',
       },
@@ -143,7 +147,7 @@ export const portfolioProjects: PortfolioProject[] = [
       { src: '/gallery/rangehood-02-finished.jpg', caption: 'After: Ancona rangehood and matching recessed lights — clean lines, quiet power.' },
     ],
     supportPhotos: [
-      { src: '/gallery/electrical-romex-wall.jpg', caption: 'During: 12-gauge Romex from a 20A GFCI keeps the new hood on protected power, run to code.' },
+      { src: '/gallery/electrical-romex-wall.jpg', caption: 'During: 12-gauge Romex from a 20A GFCI puts the new hood on protected power, run neatly through the wall before it closes.' },
       { src: '/gallery/rangehood-soffit-wire.jpg', caption: 'During: the receptacle stays accessible through the LED cut-out so the hood remains plugged in and under warranty.' },
     ],
   },
