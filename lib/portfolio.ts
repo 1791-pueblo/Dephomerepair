@@ -128,20 +128,20 @@ export const portfolioProjects: PortfolioProject[] = [
         caption: 'During: the joint gets rebuilt and taped so the corner stays tight against the wet area.',
       },
       {
-        src: 'https://lh3.googleusercontent.com/pw/AP1GczPy83SjIIoNikRtiIBkEtvQU86QsyRLeq4Slx_dmifysjA4XrFvGBHoAeTcCSJxeORj89tOVxArYeD1WTMrB8uBKy01_t7qGnLKpBzlKrAHwHs2vB8=w1600',
-        caption: 'After: texture is back on and the repair disappears into the rest of the bath. Texture is included on drywall repairs.',
+        src: '/gallery/tub-wall-04-after.jpg',
+        caption: 'After: the patch is blended into the texture. The mud was still drying when we took this photo, which is why the outline shows.',
       },
     ],
   },
   {
     id: 'rangehood-protected-power',
-    title: 'Rangehood Install + Protected Power',
+    title: 'Rangehood, Recessed Lights + Ceiling Fan',
     tag: 'Electrical',
     trades: ['electrical'],
     bundle: 'single',
     type: 'before-after',
     description:
-      'Rangehood swap with matching recessed lights. Power came off a GFCI-protected circuit and stayed on a receptacle in the soffit so the manufacturer warranty stays intact — hardwiring would have voided it.',
+      'Rangehood swap with matching recessed lights, plus a new ceiling fan with a light kit on the same visit. Power for the hood came off a GFCI-protected circuit and stayed on a receptacle in the soffit so the manufacturer warranty stays intact — hardwiring would have voided it.',
     photos: [
       { src: '/gallery/rangehood-01-rough-opening.jpg', caption: 'Before: ceiling opened and the rough opening cut for the new hood.' },
       { src: '/gallery/rangehood-02-finished.jpg', caption: 'After: Ancona rangehood and matching recessed lights — clean lines, quiet power.' },
@@ -149,6 +149,7 @@ export const portfolioProjects: PortfolioProject[] = [
     supportPhotos: [
       { src: '/gallery/electrical-romex-wall.jpg', caption: 'During: 12-gauge Romex from a 20A GFCI puts the new hood on protected power, run neatly through the wall before it closes.' },
       { src: '/gallery/rangehood-soffit-wire.jpg', caption: 'During: the receptacle stays accessible through the LED cut-out so the hood remains plugged in and under warranty.' },
+      { src: '/gallery/rangehood-03-ceiling-fan.jpg', caption: 'After: a new ceiling fan with a light kit, installed as part of the same job.' },
     ],
   },
   {
@@ -212,6 +213,7 @@ export const portfolioProjects: PortfolioProject[] = [
     photos: [
       { src: 'https://lh3.googleusercontent.com/d/1ystlTeGwAvyBmNtttuRMU4WX3SfwNjgk', caption: 'During: bullnose drywall patching and a new switch box get the wall ready for the lighting rework.' },
       { src: 'https://lh3.googleusercontent.com/d/1xGsLMqyL0Es7EB53xtxgGGghj5U846zg', caption: 'After: recessed lights and pendants land on separate switches so the kitchen works better day to day.' },
+      { src: '/gallery/kitchen-pendant-after.jpg', caption: 'After: the pendant over the counter is on, part of the kitchen lighting rewire we finished in one visit.' },
       { src: 'https://lh3.googleusercontent.com/d/1ncSDRQJyoM6ROtbuJOKFrBDHPIylJl9T', caption: 'After: new receptacle cut into the 2x6 wall with a Romex feed. Drywall plus electrical in one stop is a Power Pair at 10% off labor.' },
     ],
   },

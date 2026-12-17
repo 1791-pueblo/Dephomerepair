@@ -28,7 +28,7 @@ export function PortfolioAbout({
 }) {
   return (
     <>
-      <section id="portfolio" className="py-16 sm:py-20 bg-white">
+      <section id="portfolio" className="scroll-mt-24 py-16 sm:py-20 bg-white">
         <div className="max-w-6xl mx-auto px-4 sm:px-6">
           <h2 className="text-3xl sm:text-4xl font-bold text-center mb-3 text-[#1A1A1A]">Our Work</h2>
           <p className="text-center text-[#424242] mb-10 sm:mb-12">Real projects from local homes — before, during & after. This is the kind of careful, clean work you can expect.</p>
