@@ -7,6 +7,12 @@ export type ProjectPhoto = {
   caption: string;
 };
 
+export type ProjectVideo = {
+  src: string;
+  poster: string;
+  caption: string;
+};
+
 export type PortfolioProject = {
   id: string;
   title: string;
@@ -18,6 +24,8 @@ export type PortfolioProject = {
   quoteHint?: string;
   photos: ProjectPhoto[];
   supportPhotos?: ProjectPhoto[];
+  /** Optional short clip shown as one extra slide after the photos. Loads only when tapped. */
+  video?: ProjectVideo;
 };
 
 export const tradeCardProjects: Record<
@@ -54,7 +62,7 @@ export const portfolioProjects: PortfolioProject[] = [
     photos: [
       {
         src: 'https://lh3.googleusercontent.com/d/1HxZMIpEU5uW9epRSZk4Fz1NJVKDfK8w1',
-        caption: 'Before: preconstruction layout at the vanity wall so the plumbing, electrical, and drywall plan starts from a clean baseline.',
+        caption: 'Before: the bathroom as it was when we took the job, with the drywall already torn out.',
       },
       {
         src: 'https://lh3.googleusercontent.com/d/1gYfPUl8WzmyvebtzpEnpwOuZ5rQW8kZF',
@@ -92,7 +100,6 @@ export const portfolioProjects: PortfolioProject[] = [
     description:
       'We opened up this closet, added framing support, and finished the drywall around the new opening before the barn doors went on. The result is a clean, finished closet with easier access.',
     photos: [
-      { src: '/gallery/closet-01-demolition.jpg', caption: 'Before: original closet opened up — clean slate for a layout that actually holds what you own.' },
       { src: '/gallery/closet-02-framing.jpg', caption: 'During: framing support and wall build-out set the opening before drywall goes back on.' },
       { src: '/gallery/closet-03-progress.jpg', caption: 'During: drywall progress locks in the new opening so the finished lines stay straight.' },
       { src: '/gallery/closet-04-near-finished.jpg', caption: 'During: near-finished drywall and trim prep get the closet ready for the last hardware step.' },
@@ -100,6 +107,11 @@ export const portfolioProjects: PortfolioProject[] = [
       { src: 'https://lh3.googleusercontent.com/d/1M2nFdvqDSvse3lf4b952WMtLjvtiEGzy', caption: 'After: doors are on the track and the new opening is working the way it should.' },
       { src: 'https://lh3.googleusercontent.com/d/10NrJsC_RBY4TFNucrnzhssgWDiJlZq-i', caption: 'After: doors hung open to show the finished access. If you also want closet lighting or an outlet, that can be a Power Pair at 10% off labor.' },
     ],
+    video: {
+      src: '/gallery/closet-barn-doors.mp4',
+      poster: '/gallery/closet-barn-doors-poster.jpg',
+      caption: 'Video: this closet conversion from start to the finished barn doors.',
+    },
   },
   {
     id: 'tub-wall-corner-close-in',
@@ -155,14 +167,25 @@ export const portfolioProjects: PortfolioProject[] = [
     bundle: 'single',
     type: 'before-after',
     description:
-      'Corroded outdoor hose bib replaced with new brass. Related indoor staining got an access opening so the leak could be found and stopped. The drywall close-up is a natural add-on — book both and the service call is waived.',
+      'We replaced a corroded outdoor hose bib with a new brass hose bib.',
     photos: [
       { src: '/gallery/hosebib-01-before.jpg', caption: 'Before: outdoor hose bib eaten up by corrosion and ready to fail.' },
       { src: '/gallery/hosebib-02-after.jpg', caption: 'After: new brass hose bib, tight and ready for another decade of use.' },
     ],
-    supportPhotos: [
-      { src: '/gallery/plumbing-ceiling-stain.jpg', caption: 'Before: ceiling stain above the toilet was the indoor clue that the leak story was bigger than the hose bib outside.' },
-      { src: '/gallery/plumbing-access-hole.jpg', caption: 'During: access cut to find and stop the leak. While we are there, the drywall patch can close in the same visit.' },
+  },
+  {
+    id: 'shutoff-valve-leak-repair',
+    title: 'Water Shut-Off Valve Leak Repair',
+    tag: 'Plumbing',
+    trades: ['plumbing'],
+    bundle: 'single',
+    type: 'sequence',
+    quoteHint: 'Water shut-off valve leak',
+    description:
+      'A leak at a water shut-off valve was found through a stain on the ceiling. We cut an access opening in the wall to reach the valve.',
+    photos: [
+      { src: '/gallery/plumbing-ceiling-stain.jpg', caption: 'Before: a water stain on the ceiling above the toilet and its shut-off valve.' },
+      { src: '/gallery/plumbing-access-hole.jpg', caption: 'During: an access opening cut in the wall behind the toilet to reach the shut-off valve.' },
     ],
   },
   {
@@ -285,11 +308,11 @@ export const portfolioProjects: PortfolioProject[] = [
     type: 'sequence',
     quoteHint: 'Drywall remediation',
     description:
-      'A remediation job has to look honest in the middle, not just at the end. These frames show the damaged area being worked through and then closed back up cleanly so the repair disappears into the room again.',
+      'Someone else had already torn out the damaged drywall before we arrived. We dried the area out with a blower, then hung new drywall and left it untextured.',
     photos: [
-      { src: 'https://lh3.googleusercontent.com/d/1-s17Oqnwb5-AVoeMutDDhZUs2nncHzFd', caption: 'During: remediation starts with the damaged drywall opened up so the problem area can be corrected properly.' },
-      { src: 'https://lh3.googleusercontent.com/d/1itrQ_ThctFshyAIEcg1UqQTMYg-j2W8D', caption: 'During: the second remediation pass brings the wall back into shape before the final finish.' },
-      { src: 'https://lh3.googleusercontent.com/d/1VPfwnAtLVBt-CA5tTHzhRTHaN2GAEkK0', caption: 'After: finished remediation leaves the wall clean again without advertising where the repair was.' },
+      { src: 'https://lh3.googleusercontent.com/d/1-s17Oqnwb5-AVoeMutDDhZUs2nncHzFd', caption: 'Before: the damaged drywall had already been torn out by someone else when we arrived. We dried the area out with the blower shown here.' },
+      { src: 'https://lh3.googleusercontent.com/d/1itrQ_ThctFshyAIEcg1UqQTMYg-j2W8D', caption: 'During: the framing and block wall still open, before the new drywall went up.' },
+      { src: 'https://lh3.googleusercontent.com/d/1VPfwnAtLVBt-CA5tTHzhRTHaN2GAEkK0', caption: 'After: new drywall hung beside the double doors with textured glass panels, left untextured.' },
     ],
   },
 ];

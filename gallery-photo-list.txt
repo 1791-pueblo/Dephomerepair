@@ -12,6 +12,7 @@ FEATURE ORDER
 3. Tub Wall Corner Close-In
 4. Rangehood, Recessed Lights + Ceiling Fan
 5. Hose Bib Replacement & Leak Repair
+5a. Water Shut-Off Valve Leak Repair
 6. Under-Cabinet LED Lighting
 7. Wall Lantern to LED Disc Upgrade
 8. Bathroom Exhaust Fan Upgrade
@@ -25,8 +26,6 @@ FEATURE ORDER
 TRADE CARDS
 ----------------------------------------
 DRYWALL slider
-- closet-01-demolition.jpg
-  Caption: Before — Closet: demo opened the original layout so the new storage plan could start clean.
 - closet-02-framing.jpg
   Caption: During — Closet: framing sets the new opening before drywall closes it in.
 - closet-03-progress.jpg
@@ -64,7 +63,7 @@ PLUMBING slider
 ----------------------------------------
 Slider (7 frames)
 1. https://lh3.googleusercontent.com/d/1HxZMIpEU5uW9epRSZk4Fz1NJVKDfK8w1
-Caption: Before: preconstruction layout at the vanity wall so the plumbing, electrical, and drywall plan starts from a clean baseline.
+Caption: Before: the bathroom as it was when we took the job, with the drywall already torn out.
 
 2. https://lh3.googleusercontent.com/d/1gYfPUl8WzmyvebtzpEnpwOuZ5rQW8kZF
 Caption: During: R-TECH foam set in the wall assembly to help the bathroom stays protected before finishes go back on.
@@ -88,27 +87,27 @@ Caption: After: finished vanity in place with the drywall, electrical, and plumb
 ----------------------------------------
 2. CLOSET CONVERSION WITH BARN DOORS
 ----------------------------------------
-Slider (7 frames)
-1. /gallery/closet-01-demolition.jpg
-Caption: Before: original closet opened up — clean slate for a layout that actually holds what you own.
-
-2. /gallery/closet-02-framing.jpg
+Slider (6 photos + video slide)
+1. /gallery/closet-02-framing.jpg
 Caption: During: framing support and wall build-out set the opening before drywall goes back on.
 
-3. /gallery/closet-03-progress.jpg
+2. /gallery/closet-03-progress.jpg
 Caption: During: drywall progress locks in the new opening so the finished lines stay straight.
 
-4. /gallery/closet-04-near-finished.jpg
+3. /gallery/closet-04-near-finished.jpg
 Caption: During: near-finished drywall and trim prep get the closet ready for the last hardware step.
 
-5. https://lh3.googleusercontent.com/d/1ghRaxirml0DRqZdjsl5MijDlCYOvo9Ze
+4. https://lh3.googleusercontent.com/d/1ghRaxirml0DRqZdjsl5MijDlCYOvo9Ze
 Caption: After: inside the finished closet, with shelving and the hanging rod in place.
 
-6. https://lh3.googleusercontent.com/d/1M2nFdvqDSvse3lf4b952WMtLjvtiEGzy
+5. https://lh3.googleusercontent.com/d/1M2nFdvqDSvse3lf4b952WMtLjvtiEGzy
 Caption: After: doors are on the track and the new opening is working the way it should.
 
-7. https://lh3.googleusercontent.com/d/10NrJsC_RBY4TFNucrnzhssgWDiJlZq-i
+6. https://lh3.googleusercontent.com/d/10NrJsC_RBY4TFNucrnzhssgWDiJlZq-i
 Caption: After: doors hung open to show the finished access. If you also want closet lighting or an outlet, that can be a Power Pair at 10% off labor.
+
+7. /gallery/closet-barn-doors.mp4 (poster: /gallery/closet-barn-doors-poster.jpg)
+Caption: Video: this closet conversion from start to the finished barn doors.
 
 
 ----------------------------------------
@@ -158,12 +157,16 @@ Caption: Before: outdoor hose bib eaten up by corrosion and ready to fail.
 2. /gallery/hosebib-02-after.jpg
 Caption: After: new brass hose bib, tight and ready for another decade of use.
 
-Supporting details (2 photos)
+----------------------------------------
+5a. WATER SHUT-OFF VALVE LEAK REPAIR
+----------------------------------------
+Slider (2 frames)
 1. /gallery/plumbing-ceiling-stain.jpg
-Caption: Before: ceiling stain above the toilet was the indoor clue that the leak story was bigger than the hose bib outside.
+Caption: Before: a water stain on the ceiling above the toilet and its shut-off valve.
 
 2. /gallery/plumbing-access-hole.jpg
-Caption: During: access cut to find and stop the leak. While we are there, the drywall patch can close in the same visit.
+Caption: During: an access opening cut in the wall behind the toilet to reach the shut-off valve.
+
 
 
 ----------------------------------------
@@ -269,17 +272,18 @@ Caption: After: the corner and wall repaired and finished, with the baseboard ba
 ----------------------------------------
 Slider (3 frames)
 1. https://lh3.googleusercontent.com/d/1-s17Oqnwb5-AVoeMutDDhZUs2nncHzFd
-Caption: During: remediation starts with the damaged drywall opened up so the problem area can be corrected properly.
+Caption: Before: the damaged drywall had already been torn out by someone else when we arrived. We dried the area out with the blower shown here.
 
 2. https://lh3.googleusercontent.com/d/1itrQ_ThctFshyAIEcg1UqQTMYg-j2W8D
-Caption: During: the second remediation pass brings the wall back into shape before the final finish.
+Caption: During: the framing and block wall still open, before the new drywall went up.
 
 3. https://lh3.googleusercontent.com/d/1VPfwnAtLVBt-CA5tTHzhRTHaN2GAEkK0
-Caption: After: finished remediation leaves the wall clean again without advertising where the repair was.
+Caption: After: new drywall hung beside the double doors with textured glass panels, left untextured.
 
 
 ----------------------------------------
 NOTES
+- Dec 18, 2026: Closet barn door video added as a final slide on the closet project; closet-01-demolition.jpg removed from the closet sequence. Bathroom slide 1 caption corrected (drywall already torn out by someone else). Drywall Remediation description and captions corrected (tear-out by someone else, dried with a blower, new drywall left untextured). Hose bib project kept hose-bib only; ceiling stain and access hole moved to new Water Shut-Off Valve Leak Repair project.
 - Dec 18, 2026: Outdoor GFCI on a Block Wall added after the kitchen lighting project (3-frame sequence: during wiring, testing with an outlet tester, finished; local photos, EXIF stripped; during cropped to remove leaves and debris on the right, testing cropped to remove a baseball on the right).
 - Dec 18, 2026: Bullnose Corner and Wall Dent Repair added before Drywall Remediation (3-frame sequence: before corner, before dent, after; local photos, EXIF stripped; after cropped to remove the vacuum hose, boxes, bags, and cord).
 - Dec 18, 2026: Bathroom Exhaust Fan Upgrade added after the LED disc project (3-frame sequence: before, after, and a second upgraded fan; local photos, EXIF stripped).

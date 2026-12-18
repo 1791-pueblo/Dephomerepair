@@ -1,9 +1,10 @@
 'use client';
 
-import { useRef, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import Image from 'next/image';
 
 type Photo = { src: string; caption: string };
+type Video = { src: string; poster: string; caption: string };
 
 const SRC_FIXES: Record<string, string> = {
   '/gallery/bathroom-pony-wall-vanity-finished.jpg':
@@ -17,21 +18,27 @@ function resolveSrc(src: string) {
 export function ProjectPhotoSlider({
   photos,
   projectType,
+  video,
   onOpen,
 }: {
   photos: Photo[];
   projectType: 'sequence' | 'before-after' | 'single';
+  video?: Video;
   onOpen: (photo: Photo) => void;
 }) {
   const [index, setIndex] = useState(0);
+  const videoRef = useRef<HTMLVideoElement | null>(null);
   const startX = useRef<number | null>(null);
   const swiped = useRef(false);
-  const total = photos.length;
+  // An optional project video is one extra slide after the last photo.
+  const photoCount = photos.length;
+  const total = photoCount + (video ? 1 : 0);
   // Photos taller than the 4:3 frame are shown whole (object-contain) over a blurred fill.
   // Photos at 4:3 or wider keep object-cover so landscape slides look as before.
   const [portraitSrcs, setPortraitSrcs] = useState<Record<string, boolean>>({});
 
-  const currentSrc = total > 0 ? resolveSrc(photos[Math.min(index, total - 1)].src) : '';
+  const isVideoSlide = Boolean(video) && index === photoCount;
+  const currentSrc = photoCount > 0 && !isVideoSlide ? resolveSrc(photos[Math.min(index, photoCount - 1)].src) : '';
   const showWhole = portraitSrcs[currentSrc] === true;
 
   // Measured from the rendered image itself, so remote photos work the same as local ones.
@@ -40,6 +47,11 @@ export function ProjectPhotoSlider({
     const tallerThanFrame = img.naturalWidth / img.naturalHeight < 4 / 3 - 0.01;
     setPortraitSrcs((prev) => (prev[currentSrc] === tallerThanFrame ? prev : { ...prev, [currentSrc]: tallerThanFrame }));
   };
+
+  // Leaving the video slide pauses playback.
+  useEffect(() => {
+    if (!isVideoSlide && videoRef.current && !videoRef.current.paused) videoRef.current.pause();
+  }, [isVideoSlide]);
 
   if (total === 0) return null;
 
@@ -63,8 +75,8 @@ export function ProjectPhotoSlider({
   }
 
   const go = (dir: -1 | 1) => setIndex((i) => (i + dir + total) % total);
-  const photo = photos[index];
-  const src = resolveSrc(photo.src);
+  const photo = isVideoSlide && video ? video : photos[index];
+  const src = isVideoSlide ? photo.src : resolveSrc(photo.src);
 
   const onTouchStart = (e: React.TouchEvent) => {
     e.stopPropagation();
@@ -89,6 +101,34 @@ export function ProjectPhotoSlider({
         onTouchStart={onTouchStart}
         onTouchEnd={onTouchEnd}
       >
+        {isVideoSlide && video ? (
+          <div className="absolute inset-0 z-0">
+            {/* Poster fills the frame blurred behind the tall 9:16 video, same treatment as tall photos. */}
+            <Image
+              src={video.poster}
+              alt=""
+              aria-hidden="true"
+              fill
+              sizes="(max-width: 768px) 100vw, 48rem"
+              className="object-cover blur-xl scale-110"
+              loading="lazy"
+            />
+            <span aria-hidden="true" className="absolute inset-0 bg-slate-900/25" />
+            <video
+              ref={videoRef}
+              controls
+              playsInline
+              preload="none"
+              poster={video.poster}
+              aria-label={video.caption}
+              onTouchStart={(e) => e.stopPropagation()}
+              onTouchEnd={(e) => e.stopPropagation()}
+              className="absolute inset-y-0 left-1/2 z-[1] h-full aspect-[9/16] -translate-x-1/2 bg-black"
+            >
+              <source src={video.src} type="video/mp4" />
+            </video>
+          </div>
+        ) : (
         <button
           type="button"
           onClick={(e) => {
@@ -125,7 +165,11 @@ export function ProjectPhotoSlider({
             ref={measurePhoto}
           />
         </button>
+        )}
 
+        {isVideoSlide && (
+          <span className="pointer-events-none absolute top-3 left-3 z-10 bg-[#005683]/90 text-white text-xs font-bold px-2.5 py-1 rounded-full shadow">▶ Video</span>
+        )}
         {projectType === 'before-after' && index === 0 && (
           <span className="absolute top-3 left-3 z-10 bg-slate-700/90 text-white text-xs font-bold px-2.5 py-1 rounded-full shadow">Before</span>
         )}
@@ -135,7 +179,7 @@ export function ProjectPhotoSlider({
         {projectType === 'sequence' && index === 0 && (
           <span className="absolute top-3 left-3 z-10 bg-slate-700/90 text-white text-xs font-bold px-2.5 py-1 rounded-full shadow">Start</span>
         )}
-        {projectType === 'sequence' && index === total - 1 && (
+        {projectType === 'sequence' && index === photoCount - 1 && (
           <span className="absolute top-3 right-3 z-10 bg-green-500 text-white text-xs font-bold px-2.5 py-1 rounded-full shadow">✓ Completed</span>
         )}
 
@@ -167,7 +211,7 @@ export function ProjectPhotoSlider({
       <p className="text-center text-xs text-gray-400 mt-1">{index + 1} / {total}</p>
 
       <div className="mt-3 flex justify-center gap-2">
-        {photos.map((_, i) => (
+        {Array.from({ length: total }, (_, i) => (
           <button
             key={i}
             type="button"
@@ -176,7 +220,7 @@ export function ProjectPhotoSlider({
               setIndex(i);
             }}
             className={`w-2.5 h-2.5 rounded-full transition ${i === index ? 'bg-[#005683]' : 'bg-slate-300 hover:bg-slate-400'}`}
-            aria-label={`Go to photo ${i + 1}`}
+            aria-label={`${video && i === photoCount ? 'Go to video' : `Go to photo ${i + 1}`}`}
           />
         ))}
       </div>

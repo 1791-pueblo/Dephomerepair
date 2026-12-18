@@ -89,7 +89,7 @@ export const SERVICE_PAGES: Record<
       { title: 'Appliance Hookups', detail: 'Dishwashers, ice makers, and garbage disposals.' },
       { title: 'Drain & Leak Care', detail: 'Addressing under-sink drips and slow-moving drains.' },
     ],
-    projectIds: ['hose-bib-leak-repair', 'bathroom-pony-wall-vanity'],
+    projectIds: ['hose-bib-leak-repair', 'shutoff-valve-leak-repair', 'bathroom-pony-wall-vanity'],
   },
 };
 

@@ -39,7 +39,7 @@ export function PortfolioAbout({
                 <span className="text-xs font-semibold bg-[#0056B3]/10 text-[#0056B3] px-3 py-1 rounded-full">{project.tag}</span>
               </div>
               <p className="text-[#424242] text-sm mb-6 max-w-2xl">{project.description}</p>
-              <ProjectPhotoSlider photos={project.photos} projectType={project.type} onOpen={setLightbox} />
+              <ProjectPhotoSlider photos={project.photos} projectType={project.type} video={project.video} onOpen={setLightbox} />
               {project.supportPhotos && project.supportPhotos.length > 0 && (
                 <div className="mt-4">
                   <p className="text-xs font-semibold text-gray-500 uppercase tracking-wide mb-2">Supporting details</p>

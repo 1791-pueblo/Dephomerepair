@@ -65,7 +65,7 @@ export function ServicePageView({ serviceKey }: { serviceKey: ServiceKey }) {
             <div key={project.id} className="mb-12 last:mb-0">
               <h3 className="text-xl font-bold text-[#1A1A1A] mb-2">{project.title}</h3>
               <p className="text-sm text-[#424242] mb-4">{project.description}</p>
-              <ProjectPhotoSlider photos={project.photos} projectType={project.type} onOpen={setLightbox} />
+              <ProjectPhotoSlider photos={project.photos} projectType={project.type} video={project.video} onOpen={setLightbox} />
             </div>
           ))}
         </div>
