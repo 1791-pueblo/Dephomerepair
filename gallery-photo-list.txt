@@ -14,9 +14,12 @@ FEATURE ORDER
 5. Hose Bib Replacement & Leak Repair
 6. Under-Cabinet LED Lighting
 7. Wall Lantern to LED Disc Upgrade
-8. Water Heater Heating Element Replacement
-9. Kitchen Lighting Rewire and New Outlet
-10. Drywall Remediation
+8. Bathroom Exhaust Fan Upgrade
+9. Water Heater Heating Element Replacement
+10. Kitchen Lighting Rewire and New Outlet
+11. Outdoor GFCI on a Block Wall
+12. Bullnose Corner and Wall Dent Repair
+13. Drywall Remediation
 
 ----------------------------------------
 TRADE CARDS
@@ -189,7 +192,21 @@ Caption: After: the LED disc light turned on.
 
 
 ----------------------------------------
-8. WATER HEATER HEATING ELEMENT REPLACEMENT
+8. BATHROOM EXHAUST FAN UPGRADE
+----------------------------------------
+Slider (3 frames)
+1. /gallery/exhaust-fan-01-before.jpg
+Caption: Before: the ceiling opened up with the old fan out and the duct and wiring exposed.
+
+2. /gallery/exhaust-fan-02-after.jpg
+Caption: After: the new exhaust fan installed, with the patch around the grille ready for the finish.
+
+3. /gallery/exhaust-fan-03-after-second.jpg
+Caption: After: a second exhaust fan we upgraded on the same job, finished and in place.
+
+
+----------------------------------------
+9. WATER HEATER HEATING ELEMENT REPLACEMENT
 ----------------------------------------
 Slider (3 frames)
 1. https://lh3.googleusercontent.com/d/1WKZrcTa9Nu6loVudX6HBba7beAgLC-OI
@@ -203,11 +220,11 @@ Caption: After: new heating element installed and the repair ready to bring hot 
 
 
 ----------------------------------------
-9. KITCHEN LIGHTING REWIRE AND NEW OUTLET
+10. KITCHEN LIGHTING REWIRE AND NEW OUTLET
 ----------------------------------------
 Slider (4 frames)
 1. https://lh3.googleusercontent.com/d/1ystlTeGwAvyBmNtttuRMU4WX3SfwNjgk
-Caption: During: bullnose drywall patching and a new switch box get the wall ready for the lighting rework.
+Caption: Before: the recessed lights and pendants all on one switch, while bullnose drywall patching and a new switch box get the wall ready for the rework.
 
 2. https://lh3.googleusercontent.com/d/1xGsLMqyL0Es7EB53xtxgGGghj5U846zg
 Caption: After: recessed lights and pendants land on separate switches so the kitchen works better day to day.
@@ -220,7 +237,35 @@ Caption: After: the new outlet we installed at the end of the kitchen peninsula,
 
 
 ----------------------------------------
-10. DRYWALL REMEDIATION
+11. OUTDOOR GFCI ON A BLOCK WALL
+----------------------------------------
+Slider (3 frames)
+1. /gallery/outdoor-gfci-01-during.jpg
+Caption: During: wiring the new GFCI into its weatherproof box, with power brought through from the existing GFCI on the other side of the wall.
+
+2. /gallery/outdoor-gfci-02-testing.jpg
+Caption: Testing: checking the new GFCI with an outlet tester before closing it up.
+
+3. /gallery/outdoor-gfci-03-after.jpg
+Caption: After: the new GFCI installed in its weatherproof box on the block wall.
+
+
+----------------------------------------
+12. BULLNOSE CORNER AND WALL DENT REPAIR
+----------------------------------------
+Slider (3 frames)
+1. /gallery/bullnose-corner-01-before.jpg
+Caption: Before: the bullnose corner broken open, with the corner bead exposed and a crack running up the texture.
+
+2. /gallery/bullnose-corner-02-before-dent.jpg
+Caption: Before: a dent in the wall face next to the corner.
+
+3. /gallery/bullnose-corner-03-after.jpg
+Caption: After: the corner and wall repaired and finished, with the baseboard back in place.
+
+
+----------------------------------------
+13. DRYWALL REMEDIATION
 ----------------------------------------
 Slider (3 frames)
 1. https://lh3.googleusercontent.com/d/1-s17Oqnwb5-AVoeMutDDhZUs2nncHzFd
@@ -235,6 +280,9 @@ Caption: After: finished remediation leaves the wall clean again without adverti
 
 ----------------------------------------
 NOTES
+- Dec 18, 2026: Outdoor GFCI on a Block Wall added after the kitchen lighting project (3-frame sequence: during wiring, testing with an outlet tester, finished; local photos, EXIF stripped; during cropped to remove leaves and debris on the right, testing cropped to remove a baseball on the right).
+- Dec 18, 2026: Bullnose Corner and Wall Dent Repair added before Drywall Remediation (3-frame sequence: before corner, before dent, after; local photos, EXIF stripped; after cropped to remove the vacuum hose, boxes, bags, and cord).
+- Dec 18, 2026: Bathroom Exhaust Fan Upgrade added after the LED disc project (3-frame sequence: before, after, and a second upgraded fan; local photos, EXIF stripped).
 - Dec 17, 2026: bathroom outlet close-up (former slot 4, burned-in text overlay) removed; closet shelves photo moved into the after sequence; rangehood support photos moved into the slider in before, during, after order; Wall Lantern to LED Disc Upgrade added.
 - Do not add new sliders for jobs with fewer than 3 sequenced frames.
 - Use Drive stills through https://lh3.googleusercontent.com/d/FILE_ID.

@@ -196,6 +196,22 @@ export const portfolioProjects: PortfolioProject[] = [
     ],
   },
   {
+    id: 'bathroom-exhaust-fan-upgrade',
+    title: 'Bathroom Exhaust Fan Upgrade',
+    tag: 'Electrical',
+    trades: ['electrical'],
+    bundle: 'single',
+    type: 'sequence',
+    quoteHint: 'Exhaust fan upgrade',
+    description:
+      'We upgraded two exhaust fans on this job. We removed the old fans and installed new exhaust fans in the same ceiling openings.',
+    photos: [
+      { src: '/gallery/exhaust-fan-01-before.jpg', caption: 'Before: the ceiling opened up with the old fan out and the duct and wiring exposed.' },
+      { src: '/gallery/exhaust-fan-02-after.jpg', caption: 'After: the new exhaust fan installed, with the patch around the grille ready for the finish.' },
+      { src: '/gallery/exhaust-fan-03-after-second.jpg', caption: 'After: a second exhaust fan we upgraded on the same job, finished and in place.' },
+    ],
+  },
+  {
     id: 'water-heater-element-replacement',
     title: 'Water Heater Heating Element Replacement',
     tag: 'Electrical',
@@ -222,10 +238,42 @@ export const portfolioProjects: PortfolioProject[] = [
     description:
       'This kitchen update needed both electrical work and drywall cleanup: switch-box changes, patching around the bullnose, new recessed and pendant lighting, and a new receptacle. One visit handled the rewire and the wall repair so the finish looked intentional, not patched together.',
     photos: [
-      { src: 'https://lh3.googleusercontent.com/d/1ystlTeGwAvyBmNtttuRMU4WX3SfwNjgk', caption: 'During: bullnose drywall patching and a new switch box get the wall ready for the lighting rework.' },
+      { src: 'https://lh3.googleusercontent.com/d/1ystlTeGwAvyBmNtttuRMU4WX3SfwNjgk', caption: 'Before: the recessed lights and pendants all on one switch, while bullnose drywall patching and a new switch box get the wall ready for the rework.' },
       { src: 'https://lh3.googleusercontent.com/d/1xGsLMqyL0Es7EB53xtxgGGghj5U846zg', caption: 'After: recessed lights and pendants land on separate switches so the kitchen works better day to day.' },
       { src: '/gallery/kitchen-pendant-after.jpg', caption: 'After: the pendant over the counter is on, part of the kitchen lighting rewire we finished in one visit.' },
       { src: 'https://lh3.googleusercontent.com/d/1ncSDRQJyoM6ROtbuJOKFrBDHPIylJl9T', caption: 'After: the new outlet we installed at the end of the kitchen peninsula, fed by new wire run from an existing receptacle in the peninsula side wall. Drywall plus electrical in one stop is a Power Pair at 10% off labor.' },
+    ],
+  },
+  {
+    id: 'outdoor-gfci-block-wall',
+    title: 'Outdoor GFCI on a Block Wall',
+    tag: 'Electrical',
+    trades: ['electrical'],
+    bundle: 'single',
+    type: 'sequence',
+    quoteHint: 'Outdoor GFCI install',
+    description:
+      'We added a new outdoor GFCI receptacle on a block wall, running power from the load side of an existing GFCI on the other side of the wall.',
+    photos: [
+      { src: '/gallery/outdoor-gfci-01-during.jpg', caption: 'During: wiring the new GFCI into its weatherproof box, with power brought through from the existing GFCI on the other side of the wall.' },
+      { src: '/gallery/outdoor-gfci-02-testing.jpg', caption: 'Testing: checking the new GFCI with an outlet tester before closing it up.' },
+      { src: '/gallery/outdoor-gfci-03-after.jpg', caption: 'After: the new GFCI installed in its weatherproof box on the block wall.' },
+    ],
+  },
+  {
+    id: 'bullnose-corner-wall-dent-repair',
+    title: 'Bullnose Corner and Wall Dent Repair',
+    tag: 'Drywall',
+    trades: ['drywall'],
+    bundle: 'single',
+    type: 'sequence',
+    quoteHint: 'Bullnose corner and wall repair',
+    description:
+      'We repaired a damaged bullnose corner and a dent in the wall beside it.',
+    photos: [
+      { src: '/gallery/bullnose-corner-01-before.jpg', caption: 'Before: the bullnose corner broken open, with the corner bead exposed and a crack running up the texture.' },
+      { src: '/gallery/bullnose-corner-02-before-dent.jpg', caption: 'Before: a dent in the wall face next to the corner.' },
+      { src: '/gallery/bullnose-corner-03-after.jpg', caption: 'After: the corner and wall repaired and finished, with the baseboard back in place.' },
     ],
   },
   {

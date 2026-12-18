@@ -43,7 +43,7 @@ export const SERVICE_PAGES: Record<
       { title: 'Corner Bead & Trim Repair', detail: 'Fixing those high-traffic dings and dents.' },
       { title: 'Full Surface Refresh', detail: 'Skim coating and smoothing for a modern look.' },
     ],
-    projectIds: ['tub-wall-corner-close-in', 'closet-conversion-barn-doors', 'drywall-remediation'],
+    projectIds: ['tub-wall-corner-close-in', 'closet-conversion-barn-doors', 'drywall-remediation', 'bullnose-corner-wall-dent-repair'],
   },
   electrical: {
     slug: 'electrical',
@@ -66,7 +66,7 @@ export const SERVICE_PAGES: Record<
       { title: 'Device Refresh', detail: 'Swapping outdated almond switches for clean, modern white.' },
       { title: 'Safety Upgrades', detail: 'GFCI installation and battery or standalone smoke/CO detectors. No hardwired alarms.' },
     ],
-    projectIds: ['rangehood-protected-power', 'under-cabinet-led-lighting', 'kitchen-lighting-rewire-outlet'],
+    projectIds: ['rangehood-protected-power', 'under-cabinet-led-lighting', 'kitchen-lighting-rewire-outlet', 'outdoor-gfci-block-wall'],
   },
   plumbing: {
     slug: 'plumbing',
