@@ -66,7 +66,7 @@ export const SERVICE_PAGES: Record<
       { title: 'Device Refresh', detail: 'Swapping outdated almond switches for clean, modern white.' },
       { title: 'Safety Upgrades', detail: 'GFCI installation and battery or standalone smoke/CO detectors. No hardwired alarms.' },
     ],
-    projectIds: ['rangehood-protected-power', 'under-cabinet-led-lighting', 'kitchen-lighting-rewire-outlet', 'outdoor-gfci-block-wall'],
+    projectIds: ['rangehood-protected-power', 'under-cabinet-led-lighting', 'kitchen-lighting-rewire-outlet', 'outdoor-gfci-block-wall', 'bathroom-exhaust-fan-upgrade'],
   },
   plumbing: {
     slug: 'plumbing',
