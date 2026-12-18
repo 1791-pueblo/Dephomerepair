@@ -117,7 +117,7 @@ export function PortfolioAbout({
       <section id="testimonials" className="py-16 sm:py-20 bg-white">
         <div className="max-w-6xl mx-auto px-4 sm:px-6">
           <h2 className="text-3xl sm:text-4xl font-bold text-center mb-3 text-[#1A1A1A]">What Clients Say</h2>
-          <p className="text-center text-[#424242] mb-2">Reviews from my TaskRabbit customers.</p>
+          <p className="text-center text-[#424242] mb-2">Reviews from our TaskRabbit customers.</p>
           <p className="text-center mb-10 sm:mb-12">
             <a href={TASKRABBIT_PROFILE_URL} target="_blank" rel="noopener noreferrer" className="font-semibold text-[#005683] underline underline-offset-2 hover:text-[#00448F]">
               4.6★ from 21 reviews on TaskRabbit

@@ -38,7 +38,8 @@ export const tradeCardProjects: Record<
   },
 };
 
-/** Bathroom order locked to Jason's numbering. Slots 2-5 stay put. Slot 1 is the current start frame until a preconstruction photo is added. */
+/** Bathroom order locked to Jason's numbering. Slot 1 is the current start frame until a preconstruction photo is added.
+ *  The former slot 4 (outlet close-up with a burned-in text overlay, a hand, and a speed square) was removed Dec 17, 2026. */
 export const portfolioProjects: PortfolioProject[] = [
   {
     id: 'bathroom-pony-wall-vanity',
@@ -64,10 +65,6 @@ export const portfolioProjects: PortfolioProject[] = [
         caption: 'During: the vanity alcove is taking shape so the new layout lands square without calling back three different trades.',
       },
       {
-        src: 'https://lh3.googleusercontent.com/d/1YhFQUVv9csjTdJkwWLuQWxDUtkKM-c4q',
-        caption: 'During: GFCI outlet placement gets handled while the wall is open, which keeps the vanity area safer and cleaner.',
-      },
-      {
         src: 'https://lh3.googleusercontent.com/d/19sl-8DeW3HqVh9xyU8QwTNHxCs6PDH-k',
         caption: 'During: framing and board are brought back to square so the vanity install has solid, straight backing.',
       },
@@ -77,7 +74,7 @@ export const portfolioProjects: PortfolioProject[] = [
       },
       {
         src: 'https://lh3.googleusercontent.com/d/1BrECGoz9k6pblvXUktneRYrsv5p61Zrx',
-        caption: 'During: texture-ready walls mean the wet-area repair is nearly closed up and ready for the final trim-out.',
+        caption: 'During: the drywall is back up on the pony wall and vanity wall, with the plumbing stub-outs still exposed before trim-out.',
       },
       {
         src: 'https://lh3.googleusercontent.com/d/1ey_nDScbtzFrE_zOYyWl5cBW7ybxSXPX',
@@ -93,13 +90,13 @@ export const portfolioProjects: PortfolioProject[] = [
     bundle: 'single',
     type: 'sequence',
     description:
-      'This closet story stays centered on the drywall scope: demolition, framing support, board, finish, and final door-ready opening. It shows how a small layout change gets finished cleanly without turning the gallery into a generic carpentry pitch.',
+      'We opened up this closet, added framing support, and finished the drywall around the new opening before the barn doors went on. The result is a clean, finished closet with easier access.',
     photos: [
       { src: '/gallery/closet-01-demolition.jpg', caption: 'Before: original closet opened up — clean slate for a layout that actually holds what you own.' },
       { src: '/gallery/closet-02-framing.jpg', caption: 'During: framing support and wall build-out set the opening before drywall goes back on.' },
       { src: '/gallery/closet-03-progress.jpg', caption: 'During: drywall progress locks in the new opening so the finished lines stay straight.' },
-      { src: 'https://lh3.googleusercontent.com/d/1ghRaxirml0DRqZdjsl5MijDlCYOvo9Ze', caption: 'During: build-out at the wall opening shows the mid-stage cleanup before final finish work.' },
       { src: '/gallery/closet-04-near-finished.jpg', caption: 'During: near-finished drywall and trim prep get the closet ready for the last hardware step.' },
+      { src: 'https://lh3.googleusercontent.com/d/1ghRaxirml0DRqZdjsl5MijDlCYOvo9Ze', caption: 'After: inside the finished closet, with shelving and the hanging rod in place.' },
       { src: 'https://lh3.googleusercontent.com/d/1M2nFdvqDSvse3lf4b952WMtLjvtiEGzy', caption: 'After: doors are on the track and the new opening is working the way it should.' },
       { src: 'https://lh3.googleusercontent.com/d/10NrJsC_RBY4TFNucrnzhssgWDiJlZq-i', caption: 'After: doors hung open to show the finished access. If you also want closet lighting or an outlet, that can be a Power Pair at 10% off labor.' },
     ],
@@ -139,16 +136,14 @@ export const portfolioProjects: PortfolioProject[] = [
     tag: 'Electrical',
     trades: ['electrical'],
     bundle: 'single',
-    type: 'before-after',
+    type: 'sequence',
     description:
       'Rangehood swap with matching recessed lights, plus a new ceiling fan with a light kit on the same visit. Power for the hood came off a GFCI-protected circuit and stayed on a receptacle in the soffit so the manufacturer warranty stays intact — hardwiring would have voided it.',
     photos: [
       { src: '/gallery/rangehood-01-rough-opening.jpg', caption: 'Before: ceiling opened and the rough opening cut for the new hood.' },
-      { src: '/gallery/rangehood-02-finished.jpg', caption: 'After: Ancona rangehood and matching recessed lights — clean lines, quiet power.' },
-    ],
-    supportPhotos: [
       { src: '/gallery/electrical-romex-wall.jpg', caption: 'During: 12-gauge Romex from a 20A GFCI puts the new hood on protected power, run neatly through the wall before it closes.' },
       { src: '/gallery/rangehood-soffit-wire.jpg', caption: 'During: the receptacle stays accessible through the LED cut-out so the hood remains plugged in and under warranty.' },
+      { src: '/gallery/rangehood-02-finished.jpg', caption: 'After: Ancona rangehood and matching recessed lights — clean lines, quiet power.' },
       { src: '/gallery/rangehood-03-ceiling-fan.jpg', caption: 'After: a new ceiling fan with a light kit, installed as part of the same job.' },
     ],
   },
@@ -185,6 +180,22 @@ export const portfolioProjects: PortfolioProject[] = [
     ],
   },
   {
+    id: 'led-disc-upgrade',
+    title: 'Wall Lantern to LED Disc Upgrade',
+    tag: 'Electrical',
+    trades: ['electrical'],
+    bundle: 'single',
+    type: 'sequence',
+    quoteHint: 'Light fixture upgrade',
+    description:
+      'We replaced an older lantern-style wall fixture with a low-profile white LED disc light. It is a simple swap that gives the wall a cleaner look, shown here off and on.',
+    photos: [
+      { src: '/gallery/led-disc-01-before.jpg', caption: 'Before: the old lantern-style wall fixture on the textured wall.' },
+      { src: '/gallery/led-disc-02-after.jpg', caption: 'After: the new low-profile LED disc light installed in its place.' },
+      { src: '/gallery/led-disc-03-after-lit.jpg', caption: 'After: the LED disc light turned on.' },
+    ],
+  },
+  {
     id: 'water-heater-element-replacement',
     title: 'Water Heater Heating Element Replacement',
     tag: 'Electrical',
@@ -214,7 +225,7 @@ export const portfolioProjects: PortfolioProject[] = [
       { src: 'https://lh3.googleusercontent.com/d/1ystlTeGwAvyBmNtttuRMU4WX3SfwNjgk', caption: 'During: bullnose drywall patching and a new switch box get the wall ready for the lighting rework.' },
       { src: 'https://lh3.googleusercontent.com/d/1xGsLMqyL0Es7EB53xtxgGGghj5U846zg', caption: 'After: recessed lights and pendants land on separate switches so the kitchen works better day to day.' },
       { src: '/gallery/kitchen-pendant-after.jpg', caption: 'After: the pendant over the counter is on, part of the kitchen lighting rewire we finished in one visit.' },
-      { src: 'https://lh3.googleusercontent.com/d/1ncSDRQJyoM6ROtbuJOKFrBDHPIylJl9T', caption: 'After: new receptacle cut into the 2x6 wall with a Romex feed. Drywall plus electrical in one stop is a Power Pair at 10% off labor.' },
+      { src: 'https://lh3.googleusercontent.com/d/1ncSDRQJyoM6ROtbuJOKFrBDHPIylJl9T', caption: 'After: the new outlet we installed at the end of the kitchen peninsula, fed by new wire run from an existing receptacle in the peninsula side wall. Drywall plus electrical in one stop is a Power Pair at 10% off labor.' },
     ],
   },
   {

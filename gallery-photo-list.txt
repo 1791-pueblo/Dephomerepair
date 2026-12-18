@@ -1,5 +1,5 @@
 DEP Home Repair – Website Gallery Photo Set
-Organized: September 18, 2026
+Organized: September 18, 2026. Synced with lib/portfolio.ts and lib/textures.ts: December 17, 2026.
 
 JOB SLIDER RULE
 - Any job with sequenced photo count >= 3 gets a Portfolio slider.
@@ -9,12 +9,14 @@ JOB SLIDER RULE
 FEATURE ORDER
 1. Bathroom Renovation — Pony Wall Vanity
 2. Closet Conversion with Barn Doors
-3. Rangehood Install + Protected Power
-4. Hose Bib Replacement & Leak Repair
-5. Under-Cabinet LED Lighting
-6. Water Heater Heating Element Replacement
-7. Kitchen Lighting Rewire and New Outlet
-8. Drywall Remediation
+3. Tub Wall Corner Close-In
+4. Rangehood, Recessed Lights + Ceiling Fan
+5. Hose Bib Replacement & Leak Repair
+6. Under-Cabinet LED Lighting
+7. Wall Lantern to LED Disc Upgrade
+8. Water Heater Heating Element Replacement
+9. Kitchen Lighting Rewire and New Outlet
+10. Drywall Remediation
 
 ----------------------------------------
 TRADE CARDS
@@ -53,38 +55,37 @@ PLUMBING slider
 - hosebib-02-after.jpg
   Caption: After — Hose bib: a new brass bib closes out the repair with a clean, reliable finish.
 
+
 ----------------------------------------
 1. BATHROOM RENOVATION — PONY WALL VANITY
 ----------------------------------------
-JOB 01 slider (8 sequenced frames)
+Slider (7 frames)
 1. https://lh3.googleusercontent.com/d/1HxZMIpEU5uW9epRSZk4Fz1NJVKDfK8w1
 Caption: Before: preconstruction layout at the vanity wall so the plumbing, electrical, and drywall plan starts from a clean baseline.
 
 2. https://lh3.googleusercontent.com/d/1gYfPUl8WzmyvebtzpEnpwOuZ5rQW8kZF
-Caption: During: R-TECH foam set in the wall assembly to help the bathroom stay protected before finishes go back on.
+Caption: During: R-TECH foam set in the wall assembly to help the bathroom stays protected before finishes go back on.
 
 3. https://lh3.googleusercontent.com/d/1s7HqrapOAOqJ9rYSMz_qoTHRK6k4i8-9
 Caption: During: the vanity alcove is taking shape so the new layout lands square without calling back three different trades.
 
-4. https://lh3.googleusercontent.com/d/1YhFQUVv9csjTdJkwWLuQWxDUtkKM-c4q
-Caption: During: GFCI outlet placement gets handled while the wall is open, which keeps the vanity area safer and cleaner.
-
-5. https://lh3.googleusercontent.com/d/19sl-8DeW3HqVh9xyU8QwTNHxCs6PDH-k
+4. https://lh3.googleusercontent.com/d/19sl-8DeW3HqVh9xyU8QwTNHxCs6PDH-k
 Caption: During: framing and board are brought back to square so the vanity install has solid, straight backing.
 
-6. https://lh3.googleusercontent.com/d/1cwj5ptwl17krEnI6_m_70sD_Rh43tGWc
+5. https://lh3.googleusercontent.com/d/1cwj5ptwl17krEnI6_m_70sD_Rh43tGWc
 Caption: During: mud work and access patching close up the repair after the plumbing and electrical changes are finished.
 
-7. https://lh3.googleusercontent.com/d/1BrECGoz9k6pblvXUktneRYrsv5p61Zrx
-Caption: During: texture-ready walls mean the wet-area repair is nearly closed up and ready for the final trim-out.
+6. https://lh3.googleusercontent.com/d/1BrECGoz9k6pblvXUktneRYrsv5p61Zrx
+Caption: During: the drywall is back up on the pony wall and vanity wall, with the plumbing stub-outs still exposed before trim-out.
 
-8. https://lh3.googleusercontent.com/d/1ey_nDScbtzFrE_zOYyWl5cBW7ybxSXPX
+7. https://lh3.googleusercontent.com/d/1ey_nDScbtzFrE_zOYyWl5cBW7ybxSXPX
 Caption: After: finished vanity in place with the drywall, electrical, and plumbing handled in one project. Triple Play is 15% off labor when all three trades are booked together.
+
 
 ----------------------------------------
 2. CLOSET CONVERSION WITH BARN DOORS
 ----------------------------------------
-JOB 02 slider (7 sequenced frames)
+Slider (7 frames)
 1. /gallery/closet-01-demolition.jpg
 Caption: Before: original closet opened up — clean slate for a layout that actually holds what you own.
 
@@ -94,11 +95,11 @@ Caption: During: framing support and wall build-out set the opening before drywa
 3. /gallery/closet-03-progress.jpg
 Caption: During: drywall progress locks in the new opening so the finished lines stay straight.
 
-4. https://lh3.googleusercontent.com/d/1ghRaxirml0DRqZdjsl5MijDlCYOvo9Ze
-Caption: During: build-out at the wall opening shows the mid-stage cleanup before final finish work.
-
-5. /gallery/closet-04-near-finished.jpg
+4. /gallery/closet-04-near-finished.jpg
 Caption: During: near-finished drywall and trim prep get the closet ready for the last hardware step.
+
+5. https://lh3.googleusercontent.com/d/1ghRaxirml0DRqZdjsl5MijDlCYOvo9Ze
+Caption: After: inside the finished closet, with shelving and the hanging rod in place.
 
 6. https://lh3.googleusercontent.com/d/1M2nFdvqDSvse3lf4b952WMtLjvtiEGzy
 Caption: After: doors are on the track and the new opening is working the way it should.
@@ -106,25 +107,91 @@ Caption: After: doors are on the track and the new opening is working the way it
 7. https://lh3.googleusercontent.com/d/10NrJsC_RBY4TFNucrnzhssgWDiJlZq-i
 Caption: After: doors hung open to show the finished access. If you also want closet lighting or an outlet, that can be a Power Pair at 10% off labor.
 
-----------------------------------------
-3. RANGEHOOD INSTALL + PROTECTED POWER
-----------------------------------------
-Existing before/after stays in place.
 
 ----------------------------------------
-4. HOSE BIB REPLACEMENT & LEAK REPAIR
+3. TUB WALL CORNER CLOSE-IN
 ----------------------------------------
-Existing before/after stays in place.
+Slider (4 frames)
+1. /gallery/tub-wall-01-before.jpg
+Caption: Before: the wall next to the tub had failed, with peeling texture and an open hole at the corner.
+
+2. https://lh3.googleusercontent.com/pw/AP1GczOgMo6G8i-JAmd5ws-aGvSQtf8EJtEKT5C4hhueuSfXMgIqElPP-YC4uAs1EjYLh4hPWx9cpPPIP5CwyZC475LgXC1flY-z9rMkvDZ-XOqkDBv1qQI=w1600
+Caption: Before: the corner had opened up at the fixture line and needed a proper drywall close-in, not a smear of caulk.
+
+3. https://lh3.googleusercontent.com/pw/AP1GczPYyPOd_7Q485A503lHD_6uFaofGtJYXV0VgmnZQkzg6nZ4JzWqyGxmQKFkK3Th65O7_c6CHljEzSXNK8NkXEwvl6iLi0X3VFV5mQJO3ig_KakAx_o=w1600
+Caption: During: the joint gets rebuilt and taped so the corner stays tight against the wet area.
+
+4. /gallery/tub-wall-04-after.jpg
+Caption: After: the patch is blended into the texture. The mud was still drying when we took this photo, which is why the outline shows.
+
 
 ----------------------------------------
-5. UNDER-CABINET LED LIGHTING
+4. RANGEHOOD, RECESSED LIGHTS + CEILING FAN
 ----------------------------------------
-Existing single photo stays in place.
+Slider (5 frames)
+1. /gallery/rangehood-01-rough-opening.jpg
+Caption: Before: ceiling opened and the rough opening cut for the new hood.
+
+2. /gallery/electrical-romex-wall.jpg
+Caption: During: 12-gauge Romex from a 20A GFCI puts the new hood on protected power, run neatly through the wall before it closes.
+
+3. /gallery/rangehood-soffit-wire.jpg
+Caption: During: the receptacle stays accessible through the LED cut-out so the hood remains plugged in and under warranty.
+
+4. /gallery/rangehood-02-finished.jpg
+Caption: After: Ancona rangehood and matching recessed lights — clean lines, quiet power.
+
+5. /gallery/rangehood-03-ceiling-fan.jpg
+Caption: After: a new ceiling fan with a light kit, installed as part of the same job.
+
 
 ----------------------------------------
-6. WATER HEATER HEATING ELEMENT REPLACEMENT
+5. HOSE BIB REPLACEMENT & LEAK REPAIR
 ----------------------------------------
-JOB 07 slider (3 sequenced frames)
+Slider (2 frames)
+1. /gallery/hosebib-01-before.jpg
+Caption: Before: outdoor hose bib eaten up by corrosion and ready to fail.
+
+2. /gallery/hosebib-02-after.jpg
+Caption: After: new brass hose bib, tight and ready for another decade of use.
+
+Supporting details (2 photos)
+1. /gallery/plumbing-ceiling-stain.jpg
+Caption: Before: ceiling stain above the toilet was the indoor clue that the leak story was bigger than the hose bib outside.
+
+2. /gallery/plumbing-access-hole.jpg
+Caption: During: access cut to find and stop the leak. While we are there, the drywall patch can close in the same visit.
+
+
+----------------------------------------
+6. UNDER-CABINET LED LIGHTING
+----------------------------------------
+Slider (2 frames)
+1. https://lh3.googleusercontent.com/d/1lNkLzndirReZtVZ8ye0UwBjuKSM6ilAe
+Caption: Night view: low-voltage LED strip under the cabinets illuminates the wall and counter area with even cool-white light.
+
+2. https://lh3.googleusercontent.com/d/11m1L-moDA0k7tWeatLmUIlQ-UCTo_eoo
+Caption: Daytime view: under-cabinet LED lighting installed along the cabinet underside, ready to provide task light on the counter without extra ceiling cans.
+
+
+----------------------------------------
+7. WALL LANTERN TO LED DISC UPGRADE
+----------------------------------------
+Slider (3 frames)
+1. /gallery/led-disc-01-before.jpg
+Caption: Before: the old lantern-style wall fixture on the textured wall.
+
+2. /gallery/led-disc-02-after.jpg
+Caption: After: the new low-profile LED disc light installed in its place.
+
+3. /gallery/led-disc-03-after-lit.jpg
+Caption: After: the LED disc light turned on.
+
+
+----------------------------------------
+8. WATER HEATER HEATING ELEMENT REPLACEMENT
+----------------------------------------
+Slider (3 frames)
 1. https://lh3.googleusercontent.com/d/1WKZrcTa9Nu6loVudX6HBba7beAgLC-OI
 Caption: During: the heating element is removed so the failed part can be checked instead of guessing.
 
@@ -134,23 +201,28 @@ Caption: During: failed element out of the tank, confirming why the heater was n
 3. https://lh3.googleusercontent.com/d/1UTqmoJHe0LOLs6b-wIJj_oC-O9t0MYqz
 Caption: After: new heating element installed and the repair ready to bring hot water back.
 
+
 ----------------------------------------
-7. KITCHEN LIGHTING REWIRE AND NEW OUTLET
+9. KITCHEN LIGHTING REWIRE AND NEW OUTLET
 ----------------------------------------
-JOB 08 slider (3 sequenced frames)
+Slider (4 frames)
 1. https://lh3.googleusercontent.com/d/1ystlTeGwAvyBmNtttuRMU4WX3SfwNjgk
 Caption: During: bullnose drywall patching and a new switch box get the wall ready for the lighting rework.
 
 2. https://lh3.googleusercontent.com/d/1xGsLMqyL0Es7EB53xtxgGGghj5U846zg
 Caption: After: recessed lights and pendants land on separate switches so the kitchen works better day to day.
 
-3. https://lh3.googleusercontent.com/d/1ncSDRQJyoM6ROtbuJOKFrBDHPIylJl9T
-Caption: After: new receptacle cut into the 2x6 wall with a Romex feed. Drywall plus electrical in one stop is a Power Pair at 10% off labor.
+3. /gallery/kitchen-pendant-after.jpg
+Caption: After: the pendant over the counter is on, part of the kitchen lighting rewire we finished in one visit.
+
+4. https://lh3.googleusercontent.com/d/1ncSDRQJyoM6ROtbuJOKFrBDHPIylJl9T
+Caption: After: the new outlet we installed at the end of the kitchen peninsula, fed by new wire run from an existing receptacle in the peninsula side wall. Drywall plus electrical in one stop is a Power Pair at 10% off labor.
+
 
 ----------------------------------------
-8. DRYWALL REMEDIATION
+10. DRYWALL REMEDIATION
 ----------------------------------------
-JOB 10 slider (3 sequenced frames)
+Slider (3 frames)
 1. https://lh3.googleusercontent.com/d/1-s17Oqnwb5-AVoeMutDDhZUs2nncHzFd
 Caption: During: remediation starts with the damaged drywall opened up so the problem area can be corrected properly.
 
@@ -160,8 +232,10 @@ Caption: During: the second remediation pass brings the wall back into shape bef
 3. https://lh3.googleusercontent.com/d/1VPfwnAtLVBt-CA5tTHzhRTHaN2GAEkK0
 Caption: After: finished remediation leaves the wall clean again without advertising where the repair was.
 
+
 ----------------------------------------
 NOTES
+- Dec 17, 2026: bathroom outlet close-up (former slot 4, burned-in text overlay) removed; closet shelves photo moved into the after sequence; rangehood support photos moved into the slider in before, during, after order; Wall Lantern to LED Disc Upgrade added.
 - Do not add new sliders for jobs with fewer than 3 sequenced frames.
 - Use Drive stills through https://lh3.googleusercontent.com/d/FILE_ID.
 - Captions for portfolio photos should include Before, During, or After.
@@ -175,6 +249,7 @@ Cropped (mailbox and clutter removed), EXIF stripped, Jason confirmed he did thi
 - entrydoor-03-security-door.jpg
   Caption: Finished: security door hung over the new entry door, latching clean.
 
+
 ----------------------------------------
 WALL TEXTURES WE OFFER (section #drywall-textures)
 ----------------------------------------
@@ -183,12 +258,14 @@ Copy lives in lib/textures.ts. Photos and the looping clip live in public/galler
 Santa Barbara and popcorn are not included. Orange peel and smooth walls are mentioned in the intro until photos arrive.
 
 Santa Fe (featured)
-- /gallery/textures/santa-fe-80-20.mp4 (E01, title band filled from neighboring rows, H.264, muted, 960x720, ~11s, ~1.1MB)
+- /gallery/textures/santa-fe-80-20.mp4 (E01, title band filled from neighboring rows, H.264, muted, 960x326 as served, ~11s, ~0.8MB)
 - /gallery/textures/santa-fe-80-20-poster.jpg (frame at ~4s after title removal)
 - /gallery/textures/santa-fe-80-20.jpg (medium)
 - /gallery/textures/santa-fe-80-20-detail.jpg (D02 close-up from the Santa fe 80/20 album, caption cropped)
 - /gallery/textures/santa-fe-70-30.jpg (medium)
 - /gallery/textures/santa-fe-60-40.jpg (medium, cropped to remove the coin)
+- /gallery/textures/santa-fe-60-40.mp4 (close-up pan, portrait 540x1200, ~14s, muted)
+- /gallery/textures/santa-fe-60-40-poster.jpg
 Line: A mostly flattened finish with skipped pockets. In Arizona this is often asked for as 80/20, 70/30, or 60/40.
 Variant lines: 80/20 the lightest look; 70/30 a balanced Santa Fe; 60/40 the most textured of the three.
 Note: The earlier santa-fe-texture.mp4 / santa-fe-poster.jpg (70/30 close-up pan) remain in the folder but are not shown in this draft.
