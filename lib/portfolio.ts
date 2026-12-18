@@ -161,7 +161,7 @@ export const portfolioProjects: PortfolioProject[] = [
   },
   {
     id: 'hose-bib-leak-repair',
-    title: 'Hose Bib Replacement & Leak Repair',
+    title: 'Hose Bib Replacement',
     tag: 'Plumbing',
     trades: ['plumbing'],
     bundle: 'single',
@@ -171,21 +171,6 @@ export const portfolioProjects: PortfolioProject[] = [
     photos: [
       { src: '/gallery/hosebib-01-before.jpg', caption: 'Before: outdoor hose bib eaten up by corrosion and ready to fail.' },
       { src: '/gallery/hosebib-02-after.jpg', caption: 'After: new brass hose bib, tight and ready for another decade of use.' },
-    ],
-  },
-  {
-    id: 'shutoff-valve-leak-repair',
-    title: 'Water Shut-Off Valve Leak Repair',
-    tag: 'Plumbing',
-    trades: ['plumbing'],
-    bundle: 'single',
-    type: 'sequence',
-    quoteHint: 'Water shut-off valve leak',
-    description:
-      'A leak at a water shut-off valve was found through a stain on the ceiling. We cut an access opening in the wall to reach the valve.',
-    photos: [
-      { src: '/gallery/plumbing-ceiling-stain.jpg', caption: 'Before: a water stain on the ceiling above the toilet and its shut-off valve.' },
-      { src: '/gallery/plumbing-access-hole.jpg', caption: 'During: an access opening cut in the wall behind the toilet to reach the shut-off valve.' },
     ],
   },
   {
@@ -308,11 +293,11 @@ export const portfolioProjects: PortfolioProject[] = [
     type: 'sequence',
     quoteHint: 'Drywall remediation',
     description:
-      'Someone else had already torn out the damaged drywall before we arrived. We dried the area out with a blower, then hung new drywall and left it untextured.',
+      'Someone else had already torn out the damaged drywall before we arrived. We dried the area out and hung new drywall. Texture wasn\'t part of our scope.',
     photos: [
       { src: 'https://lh3.googleusercontent.com/d/1-s17Oqnwb5-AVoeMutDDhZUs2nncHzFd', caption: 'Before: the damaged drywall had already been torn out by someone else when we arrived. We dried the area out with the blower shown here.' },
       { src: 'https://lh3.googleusercontent.com/d/1itrQ_ThctFshyAIEcg1UqQTMYg-j2W8D', caption: 'During: the framing and block wall still open, before the new drywall went up.' },
-      { src: 'https://lh3.googleusercontent.com/d/1VPfwnAtLVBt-CA5tTHzhRTHaN2GAEkK0', caption: 'After: new drywall hung beside the double doors with textured glass panels, left untextured.' },
+      { src: 'https://lh3.googleusercontent.com/d/1VPfwnAtLVBt-CA5tTHzhRTHaN2GAEkK0', caption: 'After: new drywall hung beside the double doors with textured glass panels. Texture wasn\'t part of our scope.' },
     ],
   },
 ];

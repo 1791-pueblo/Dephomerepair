@@ -11,8 +11,7 @@ FEATURE ORDER
 2. Closet Conversion with Barn Doors
 3. Tub Wall Corner Close-In
 4. Rangehood, Recessed Lights + Ceiling Fan
-5. Hose Bib Replacement & Leak Repair
-5a. Water Shut-Off Valve Leak Repair
+5. Hose Bib Replacement
 6. Under-Cabinet LED Lighting
 7. Wall Lantern to LED Disc Upgrade
 8. Bathroom Exhaust Fan Upgrade
@@ -50,10 +49,6 @@ ELECTRICAL slider
 PLUMBING slider
 - hosebib-01-before.jpg
   Caption: Before — Hose bib: corrosion had this outdoor connection on borrowed time.
-- plumbing-access-hole.jpg
-  Caption: During — Leak repair: the access opening let the leak get found and fixed instead of guessed at.
-- plumbing-ceiling-stain.jpg
-  Caption: During — Ceiling stain: water marks inside showed why the repair needed to be traced all the way through.
 - hosebib-02-after.jpg
   Caption: After — Hose bib: a new brass bib closes out the repair with a clean, reliable finish.
 
@@ -148,7 +143,7 @@ Caption: After: a new ceiling fan with a light kit, installed as part of the sam
 
 
 ----------------------------------------
-5. HOSE BIB REPLACEMENT & LEAK REPAIR
+5. HOSE BIB REPLACEMENT
 ----------------------------------------
 Slider (2 frames)
 1. /gallery/hosebib-01-before.jpg
@@ -156,16 +151,6 @@ Caption: Before: outdoor hose bib eaten up by corrosion and ready to fail.
 
 2. /gallery/hosebib-02-after.jpg
 Caption: After: new brass hose bib, tight and ready for another decade of use.
-
-----------------------------------------
-5a. WATER SHUT-OFF VALVE LEAK REPAIR
-----------------------------------------
-Slider (2 frames)
-1. /gallery/plumbing-ceiling-stain.jpg
-Caption: Before: a water stain on the ceiling above the toilet and its shut-off valve.
-
-2. /gallery/plumbing-access-hole.jpg
-Caption: During: an access opening cut in the wall behind the toilet to reach the shut-off valve.
 
 
 
@@ -278,12 +263,12 @@ Caption: Before: the damaged drywall had already been torn out by someone else w
 Caption: During: the framing and block wall still open, before the new drywall went up.
 
 3. https://lh3.googleusercontent.com/d/1VPfwnAtLVBt-CA5tTHzhRTHaN2GAEkK0
-Caption: After: new drywall hung beside the double doors with textured glass panels, left untextured.
+Caption: After: new drywall hung beside the double doors with textured glass panels. Texture wasn't part of our scope.
 
 
 ----------------------------------------
 NOTES
-- Dec 18, 2026: Closet barn door video added as a final slide on the closet project; closet-01-demolition.jpg removed from the closet sequence. Bathroom slide 1 caption corrected (drywall already torn out by someone else). Drywall Remediation description and captions corrected (tear-out by someone else, dried with a blower, new drywall left untextured). Hose bib project kept hose-bib only; ceiling stain and access hole moved to new Water Shut-Off Valve Leak Repair project.
+- Dec 18, 2026: Closet barn door video added as a final slide on the closet project; closet-01-demolition.jpg removed from the closet sequence. Bathroom slide 1 caption corrected (drywall already torn out by someone else). Drywall Remediation description and captions corrected (tear-out by someone else, dried with a blower, new drywall hung; texture wasn't part of our scope). Hose bib project retitled "Hose Bib Replacement"; ceiling stain and access hole photos removed from the gallery.
 - Dec 18, 2026: Outdoor GFCI on a Block Wall added after the kitchen lighting project (3-frame sequence: during wiring, testing with an outlet tester, finished; local photos, EXIF stripped; during cropped to remove leaves and debris on the right, testing cropped to remove a baseball on the right).
 - Dec 18, 2026: Bullnose Corner and Wall Dent Repair added before Drywall Remediation (3-frame sequence: before corner, before dent, after; local photos, EXIF stripped; after cropped to remove the vacuum hose, boxes, bags, and cord).
 - Dec 18, 2026: Bathroom Exhaust Fan Upgrade added after the LED disc project (3-frame sequence: before, after, and a second upgraded fan; local photos, EXIF stripped).
