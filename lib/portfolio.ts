@@ -165,11 +165,12 @@ export const portfolioProjects: PortfolioProject[] = [
     tag: 'Plumbing',
     trades: ['plumbing'],
     bundle: 'single',
-    type: 'before-after',
+    type: 'sequence',
     description:
       'We replaced a corroded outdoor hose bib with a new brass hose bib.',
     photos: [
       { src: '/gallery/hosebib-01-before.jpg', caption: 'Before: outdoor hose bib eaten up by corrosion and ready to fail.' },
+      { src: '/gallery/hosebib-01b-during.jpg', caption: 'During: the old hose bib removed, leaving the copper pipe ready for the new one to be soldered on.' },
       { src: '/gallery/hosebib-02-after.jpg', caption: 'After: new brass hose bib, tight and ready for another decade of use.' },
     ],
   },
@@ -232,7 +233,7 @@ export const portfolioProjects: PortfolioProject[] = [
     photos: [
       { src: 'https://lh3.googleusercontent.com/d/1WKZrcTa9Nu6loVudX6HBba7beAgLC-OI', caption: 'During: the heating element is removed so the failed part can be checked instead of guessing.' },
       { src: 'https://lh3.googleusercontent.com/d/1kkU3uqYr2XPCBXqtAk1c-l5Qgy-RZfee', caption: 'During: failed element out of the tank, confirming why the heater was not keeping up.' },
-      { src: 'https://lh3.googleusercontent.com/d/1UTqmoJHe0LOLs6b-wIJj_oC-O9t0MYqz', caption: 'After: new heating element installed and the repair ready to bring hot water back.' },
+      { src: '/gallery/water-heater-element-installed.jpg', caption: 'After: new heating element installed and the repair ready to bring hot water back.' },
     ],
   },
   {
@@ -282,6 +283,21 @@ export const portfolioProjects: PortfolioProject[] = [
       { src: '/gallery/bullnose-corner-01-before.jpg', caption: 'Before: the bullnose corner broken open, with the corner bead exposed and a crack running up the texture.' },
       { src: '/gallery/bullnose-corner-02-before-dent.jpg', caption: 'Before: a dent in the wall face next to the corner.' },
       { src: '/gallery/bullnose-corner-03-after.jpg', caption: 'After: the corner and wall repaired and finished, with the baseboard back in place.' },
+    ],
+  },
+  {
+    id: 'plumber-cutout-patch',
+    title: 'Drywall Patch After a Plumbing Repair',
+    tag: 'Drywall',
+    trades: ['drywall'],
+    bundle: 'single',
+    type: 'before-after',
+    quoteHint: 'Drywall patch',
+    description:
+      "A plumber had cut an opening in the wall to replace the toilet's angle stop. We patched the opening and matched the texture.",
+    photos: [
+      { src: '/gallery/plumber-cutout-patch-01-before.jpg', caption: "Before: the opening left in the wall behind the toilet after a plumber replaced the angle stop." },
+      { src: '/gallery/plumber-cutout-patch-02-after.jpg', caption: 'After: the opening patched and textured, with the angle stop and supply line still in place. The mud was still drying when we took this photo, which is why the patch shows darker.' },
     ],
   },
   {

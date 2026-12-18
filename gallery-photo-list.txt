@@ -19,7 +19,8 @@ FEATURE ORDER
 10. Kitchen Lighting Rewire and New Outlet
 11. Outdoor GFCI on a Block Wall
 12. Bullnose Corner and Wall Dent Repair
-13. Drywall Remediation
+13. Drywall Patch After a Plumbing Repair
+14. Drywall Remediation
 
 ----------------------------------------
 TRADE CARDS
@@ -145,11 +146,14 @@ Caption: After: a new ceiling fan with a light kit, installed as part of the sam
 ----------------------------------------
 5. HOSE BIB REPLACEMENT
 ----------------------------------------
-Slider (2 frames)
+Slider (3 frames)
 1. /gallery/hosebib-01-before.jpg
 Caption: Before: outdoor hose bib eaten up by corrosion and ready to fail.
 
-2. /gallery/hosebib-02-after.jpg
+2. /gallery/hosebib-01b-during.jpg
+Caption: During: the old hose bib removed, leaving the copper pipe ready for the new one to be soldered on.
+
+3. /gallery/hosebib-02-after.jpg
 Caption: After: new brass hose bib, tight and ready for another decade of use.
 
 
@@ -203,7 +207,7 @@ Caption: During: the heating element is removed so the failed part can be checke
 2. https://lh3.googleusercontent.com/d/1kkU3uqYr2XPCBXqtAk1c-l5Qgy-RZfee
 Caption: During: failed element out of the tank, confirming why the heater was not keeping up.
 
-3. https://lh3.googleusercontent.com/d/1UTqmoJHe0LOLs6b-wIJj_oC-O9t0MYqz
+3. /gallery/water-heater-element-installed.jpg
 Caption: After: new heating element installed and the repair ready to bring hot water back.
 
 
@@ -253,7 +257,20 @@ Caption: After: the corner and wall repaired and finished, with the baseboard ba
 
 
 ----------------------------------------
-13. DRYWALL REMEDIATION
+13. DRYWALL PATCH AFTER A PLUMBING REPAIR
+----------------------------------------
+Before/after (2 frames)
+Description: A plumber had cut an opening in the wall to replace the toilet's angle stop. We patched the opening and matched the texture.
+
+1. /gallery/plumber-cutout-patch-01-before.jpg
+Caption: Before: the opening left in the wall behind the toilet after a plumber replaced the angle stop.
+
+2. /gallery/plumber-cutout-patch-02-after.jpg
+Caption: After: the opening patched and textured, with the angle stop and supply line still in place. The mud was still drying when we took this photo, which is why the patch shows darker.
+
+
+----------------------------------------
+14. DRYWALL REMEDIATION
 ----------------------------------------
 Slider (3 frames)
 1. https://lh3.googleusercontent.com/d/1-s17Oqnwb5-AVoeMutDDhZUs2nncHzFd
@@ -268,6 +285,8 @@ Caption: After: new drywall hung beside the double doors with textured glass pan
 
 ----------------------------------------
 NOTES
+- Dec 18, 2026: Hose bib during photo added between before and after (copper pipe stub with no fitting; EXIF stripped, resized to 1600px tall, 140px cropped from the left to remove a shadow); project type changed from before/after to sequence so the middle slide isn't badged "After". Water heater slide 3 replaced: the old photo showed the new element still in its box, and the new photo shows it installed below the thermostat (EXIF stripped, same caption).
+- Dec 18, 2026: Drywall Patch After a Plumbing Repair added before Drywall Remediation (before/after: opening behind the toilet, patched and textured; local photos, EXIF stripped, not cropped). Unused plumbing-ceiling-stain.jpg and plumbing-access-hole.jpg, earlier copies of these same two photos, deleted.
 - Dec 18, 2026: Closet barn door video added as a final slide on the closet project; closet-01-demolition.jpg removed from the closet sequence. Bathroom slide 1 caption corrected (drywall already torn out by someone else). Drywall Remediation description and captions corrected (tear-out by someone else, dried with a blower, new drywall hung; texture wasn't part of our scope). Hose bib project retitled "Hose Bib Replacement"; ceiling stain and access hole photos removed from the gallery.
 - Dec 18, 2026: Outdoor GFCI on a Block Wall added after the kitchen lighting project (3-frame sequence: during wiring, testing with an outlet tester, finished; local photos, EXIF stripped; during cropped to remove leaves and debris on the right, testing cropped to remove a baseball on the right).
 - Dec 18, 2026: Bullnose Corner and Wall Dent Repair added before Drywall Remediation (3-frame sequence: before corner, before dent, after; local photos, EXIF stripped; after cropped to remove the vacuum hose, boxes, bags, and cord).

@@ -96,8 +96,12 @@ export function ProjectPhotoSlider({
 
   return (
     <div className="relative max-w-3xl">
+      {/* Only the video slide uses a taller frame so the 9:16 clip fills most of the card width.
+          The frame keeps the full card width; its height is capped at 70vh and 720px so it stays reasonable on desktop. The aspect-ratio change is eased so switching slides resizes smoothly. */}
       <div
-        className="relative aspect-[4/3] overflow-hidden rounded-2xl border border-slate-100 shadow-sm bg-slate-50"
+        className={`relative overflow-hidden rounded-2xl border border-slate-100 shadow-sm bg-slate-50 w-full max-h-[min(70vh,720px)] transition-[aspect-ratio] duration-300 ease-in-out motion-reduce:transition-none ${
+          isVideoSlide ? 'aspect-[9/16]' : 'aspect-[4/3]'
+        }`}
         onTouchStart={onTouchStart}
         onTouchEnd={onTouchEnd}
       >

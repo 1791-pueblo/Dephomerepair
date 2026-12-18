@@ -43,7 +43,7 @@ export const SERVICE_PAGES: Record<
       { title: 'Corner Bead & Trim Repair', detail: 'Fixing those high-traffic dings and dents.' },
       { title: 'Full Surface Refresh', detail: 'Skim coating and smoothing for a modern look.' },
     ],
-    projectIds: ['tub-wall-corner-close-in', 'closet-conversion-barn-doors', 'drywall-remediation', 'bullnose-corner-wall-dent-repair'],
+    projectIds: ['tub-wall-corner-close-in', 'closet-conversion-barn-doors', 'drywall-remediation', 'bullnose-corner-wall-dent-repair', 'plumber-cutout-patch'],
   },
   electrical: {
     slug: 'electrical',
